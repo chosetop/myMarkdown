@@ -43,7 +43,7 @@ date: '2025-4-17'
   .nav { display: none; }
 }`
 Tailwind中的断点等各种响应式属性
-![pic3](https://mp-af7fce00-5123-404b-a663-efef7a2e5985.cdn.bspapp.com/blog/first-blog/pic3.png)
+![pic3](/myblog/firstblog/pic3.png)  
 `<div class=" text-sm sm:text-base md:text-lg lg:text-xl bg-blue-500 text-white">123</div>`
 
 3. 过渡 & 动画优化体验
@@ -365,7 +365,7 @@ counter.increment()
 counter.asyncIncrement()
 ```
 小结：基本只有vue2用vuex，其他都用pinia
-![pic6](/myBlog/firstBlog/pic6.png)
+![pic6](/myblog/firstblog/pic6.png)
 
 ## 十五、如果有几百张图片，应该如何显示？
 需要考虑到：
@@ -383,7 +383,7 @@ counter.asyncIncrement()
 ```js
 <img src="image.jpg" loading="lazy" />
 ```
-![pic7](/myBlog/firstBlog/pic7.png)
+![pic7](/myblog/firstblog/pic7.png)
 
 
 vue插件
