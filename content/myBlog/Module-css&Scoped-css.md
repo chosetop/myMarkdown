@@ -112,4 +112,4 @@ Vue 在编译阶段会自动做两件事
 不能选中嵌套层很深的子元素
 
 ## 总结
-![图片](https://mp-af7fce00-5123-404b-a663-efef7a2e5985.cdn.bspapp.com/blog/Scoped-Module/scoped&moudles.png)
+![pic1](/myBlog/cssModule/pic1.png)

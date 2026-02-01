@@ -91,7 +91,7 @@ const rehypePlugins = {
   'highlight': { instance: rehypeHighlight, options: {} },
 };
 
-const highlight = {"theme":{"default":"github-light","dark":"github-dark"}};
+const highlight = {"theme":"github-dark"};
 
 export { highlight, rehypePlugins, remarkPlugins };
 //# sourceMappingURL=mdc-imports.mjs.map

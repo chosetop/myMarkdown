@@ -380,12 +380,12 @@ const _routes = [
   {
     name: "index",
     path: "/",
-    component: () => import("./_nuxt/index-C8eCNjYi.js")
+    component: () => import("./_nuxt/index-BgNwJlM9.js")
   },
   {
     name: "slug",
     path: "/:slug(.*)*",
-    component: () => import("./_nuxt/_...slug_-DxIIbp-Y.js")
+    component: () => import("./_nuxt/_...slug_-CRRoWl5R.js")
   }
 ];
 const _wrapInTransition = (props, children) => {
@@ -740,20 +740,21 @@ const revive_payload_server_MVtmlZaQpj6ApFmshWfUWl5PehCebzaBf2NuRMiIbms = /* @__
     }
   }
 });
-const LazyContentDoc = defineAsyncComponent(() => import("./_nuxt/ContentDoc-CD4RHBZX.js").then((r) => r["default"] || r.default || r));
-const LazyContentList = defineAsyncComponent(() => import("./_nuxt/ContentList-jCZAQqLd.js").then((r) => r["default"] || r.default || r));
-const LazyContentNavigation = defineAsyncComponent(() => import("./_nuxt/ContentNavigation-D8lDNTrw.js").then((r) => r["default"] || r.default || r));
-const LazyContentQuery = defineAsyncComponent(() => import("./_nuxt/ContentQuery-CzStEB-k.js").then((r) => r["default"] || r.default || r));
-const LazyContentRenderer = defineAsyncComponent(() => import("./_nuxt/ContentRenderer-BFh15zrg.js").then((r) => r["default"] || r.default || r));
-const LazyContentRendererMarkdown = defineAsyncComponent(() => import("./_nuxt/ContentRendererMarkdown-OjD3aIiv.js").then((r) => r["default"] || r.default || r));
+const LazyProseImg = defineAsyncComponent(() => import("./_nuxt/ProseImg-DDaQybZW.js").then((r) => r["default"] || r.default || r));
+const LazyContentDoc = defineAsyncComponent(() => import("./_nuxt/ContentDoc-Dqbs-YyP.js").then((r) => r["default"] || r.default || r));
+const LazyContentList = defineAsyncComponent(() => import("./_nuxt/ContentList-DElDWqXM.js").then((r) => r["default"] || r.default || r));
+const LazyContentNavigation = defineAsyncComponent(() => import("./_nuxt/ContentNavigation-Cgoj2tAV.js").then((r) => r["default"] || r.default || r));
+const LazyContentQuery = defineAsyncComponent(() => import("./_nuxt/ContentQuery-C49d6nSv.js").then((r) => r["default"] || r.default || r));
+const LazyContentRenderer = defineAsyncComponent(() => import("./_nuxt/ContentRenderer-CW2kNvMn.js").then((r) => r["default"] || r.default || r));
+const LazyContentRendererMarkdown = defineAsyncComponent(() => import("./_nuxt/ContentRendererMarkdown-BVdbF5Qc.js").then((r) => r["default"] || r.default || r));
 const LazyContentSlot = defineAsyncComponent(() => import("./_nuxt/ContentSlot-COUV9ogQ.js").then((r) => r["default"] || r.default || r));
 const LazyDocumentDrivenEmpty = defineAsyncComponent(() => import("./_nuxt/DocumentDrivenEmpty-CVfz7tly.js").then((r) => r["default"] || r.default || r));
 const LazyDocumentDrivenNotFound = defineAsyncComponent(() => import("./_nuxt/DocumentDrivenNotFound-4pTrsASA.js").then((r) => r["default"] || r.default || r));
 const LazyMarkdown = defineAsyncComponent(() => import("./_nuxt/Markdown-Bu1zhsKp.js").then((r) => r["default"] || r.default || r));
-const LazyProseCode = defineAsyncComponent(() => import("./_nuxt/ProseCode-C_vIM45j.js").then((r) => r["default"] || r.default || r));
+const LazyProseCode = defineAsyncComponent(() => import("./_nuxt/ProseCode-DKypvgyU.js").then((r) => r["default"] || r.default || r));
 const LazyProseCodeInline = defineAsyncComponent(() => import("./_nuxt/ProseCodeInline-aMvh-QxL.js").then((r) => r["default"] || r.default || r));
-const LazyProsePre = defineAsyncComponent(() => import("./_nuxt/ProsePre-Cwno3XVq.js").then((r) => r["default"] || r.default || r));
-const LazyProseA = defineAsyncComponent(() => import("./_nuxt/ProseA-DVxnkC-b.js").then((r) => r["default"] || r.default || r));
+const LazyProsePre = defineAsyncComponent(() => import("./_nuxt/ProsePre-ClSanD6H.js").then((r) => r["default"] || r.default || r));
+const LazyProseA = defineAsyncComponent(() => import("./_nuxt/ProseA-DK0Uzl_X.js").then((r) => r["default"] || r.default || r));
 const LazyProseBlockquote = defineAsyncComponent(() => import("./_nuxt/ProseBlockquote-D9Xa8fwU.js").then((r) => r["default"] || r.default || r));
 const LazyProseEm = defineAsyncComponent(() => import("./_nuxt/ProseEm-DBDsFzKT.js").then((r) => r["default"] || r.default || r));
 const LazyProseH1 = defineAsyncComponent(() => import("./_nuxt/ProseH1-C7LX4wV9.js").then((r) => r["default"] || r.default || r));
@@ -763,7 +764,6 @@ const LazyProseH4 = defineAsyncComponent(() => import("./_nuxt/ProseH4-oL9ZD7zS.
 const LazyProseH5 = defineAsyncComponent(() => import("./_nuxt/ProseH5-BL5duZPy.js").then((r) => r["default"] || r.default || r));
 const LazyProseH6 = defineAsyncComponent(() => import("./_nuxt/ProseH6-D42AV63r.js").then((r) => r["default"] || r.default || r));
 const LazyProseHr = defineAsyncComponent(() => import("./_nuxt/ProseHr-DNwz3pnO.js").then((r) => r["default"] || r.default || r));
-const LazyProseImg = defineAsyncComponent(() => import("./_nuxt/ProseImg-QpZ22-60.js").then((r) => r["default"] || r.default || r));
 const LazyProseLi = defineAsyncComponent(() => import("./_nuxt/ProseLi-BeyKfAyH.js").then((r) => r["default"] || r.default || r));
 const LazyProseOl = defineAsyncComponent(() => import("./_nuxt/ProseOl-BzVGb976.js").then((r) => r["default"] || r.default || r));
 const LazyProseP = defineAsyncComponent(() => import("./_nuxt/ProseP-CylRnnBz.js").then((r) => r["default"] || r.default || r));
@@ -777,6 +777,7 @@ const LazyProseThead = defineAsyncComponent(() => import("./_nuxt/ProseThead-CJN
 const LazyProseTr = defineAsyncComponent(() => import("./_nuxt/ProseTr-B8F-03rw.js").then((r) => r["default"] || r.default || r));
 const LazyProseUl = defineAsyncComponent(() => import("./_nuxt/ProseUl-B9uL65iS.js").then((r) => r["default"] || r.default || r));
 const lazyGlobalComponents = [
+  ["ProseImg", LazyProseImg],
   ["ContentDoc", LazyContentDoc],
   ["ContentList", LazyContentList],
   ["ContentNavigation", LazyContentNavigation],
@@ -800,7 +801,6 @@ const lazyGlobalComponents = [
   ["ProseH5", LazyProseH5],
   ["ProseH6", LazyProseH6],
   ["ProseHr", LazyProseHr],
-  ["ProseImg", LazyProseImg],
   ["ProseLi", LazyProseLi],
   ["ProseOl", LazyProseOl],
   ["ProseP", LazyProseP],
@@ -886,7 +886,7 @@ const plugins = [
   prerender_server_sqIxOBipVr4FbVMA9kqWL0wT8FPop6sKAXLVfifsJzk
 ];
 const layouts = {
-  default: defineAsyncComponent(() => import("./_nuxt/default-BAClftk4.js").then((m) => m.default || m))
+  default: defineAsyncComponent(() => import("./_nuxt/default-CzUjvQJX.js").then((m) => m.default || m))
 };
 const LayoutLoader = defineComponent({
   name: "LayoutLoader",
@@ -1151,7 +1151,7 @@ const _sfc_main$1 = {
     const statusMessage = _error.statusMessage ?? (is404 ? "Page Not Found" : "Internal Server Error");
     const description = _error.message || _error.toString();
     const stack = void 0;
-    const _Error404 = defineAsyncComponent(() => import("./_nuxt/error-404-Ch9G4FBO.js"));
+    const _Error404 = defineAsyncComponent(() => import("./_nuxt/error-404-XolG90OE.js"));
     const _Error = defineAsyncComponent(() => import("./_nuxt/error-500-BP80A6cb.js"));
     const ErrorTemplate = is404 ? _Error404 : _Error;
     return (_ctx, _push, _parent, _attrs) => {
@@ -1236,8 +1236,8 @@ const entry_default = (ssrContext) => entry(ssrContext);
 export {
   _export_sfc as _,
   useRuntimeConfig as a,
-  useNuxtApp as b,
-  useRouter as c,
+  useRouter as b,
+  useNuxtApp as c,
   nuxtLinkDefaults as d,
   entry_default as default,
   asyncDataDefaults as e,

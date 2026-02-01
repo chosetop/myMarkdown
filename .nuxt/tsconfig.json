@@ -82,6 +82,9 @@
       "public": [
         "../public"
       ],
+      "public/*": [
+        "../public/*"
+      ],
       "#app": [
         "../node_modules/nuxt/dist/app"
       ],
@@ -110,7 +113,7 @@
         "./imports"
       ],
       "#app-manifest": [
-        "./manifest/meta/1beb83b2-3ae5-416a-8afb-811ac845e287.json"
+        "./manifest/meta/22c3fcfb-e770-4552-b9fd-262ef7ea095d.json"
       ],
       "#components": [
         "./components"
@@ -168,7 +171,6 @@
     "../dist",
     "../.data",
     "../node_modules",
-    "../../../node_modules",
     "../node_modules/nuxt/node_modules",
     "../node_modules/@nuxtjs/mdc/node_modules",
     "../node_modules/@nuxt/content/node_modules",

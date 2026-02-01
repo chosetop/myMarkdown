@@ -1,14 +1,11 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   modules: ['@nuxt/content'],
-  
+
   content: {
     // 配置代码高亮
     highlight: {
-      theme: {
-        default: 'github-light',
-        dark: 'github-dark'
-      },
+      theme: 'github-dark',
       preload: ['javascript', 'typescript', 'vue', 'bash', 'json', 'yaml', 'markdown', 'html', 'css']
     },
     // 配置 Markdown 解析

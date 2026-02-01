@@ -6,7 +6,7 @@ date: '2025-5-24'
 
 ## 服务端渲染
 服务端渲染顾名思义，是指将渲染的任务交给服务器进行，在浏览器（客户端）向浏览器发出请求后，服务器将html与数据库中的数据结合并渲染之后返回给浏览器，浏览器便可以直接展示内容。
-![在这里插入图片描述](https://mp-af7fce00-5123-404b-a663-efef7a2e5985.cdn.bspapp.com/blog/SSR/SSR.png)
+![pic1](/myBlog/nuxtRender/pic1.png)
 
 > 图片来自b站水哥nuxt3
 
@@ -44,7 +44,7 @@ SSR（服务端渲染）适合那些对首屏加载速度快和SEO有明确要�
 3. 在获取js文件之后，页面便由js控制后续，如ajax请求，交互事件等，通过请求服务器获取的数据来在浏览器内进行渲染。
 
 
-![在这里插入图片描述](https://mp-af7fce00-5123-404b-a663-efef7a2e5985.cdn.bspapp.com/blog/SSR/CSR.png)
+![pic2](/myBlog/nuxtRender/pic2.png)
 > 图片来自b站水哥nuxt3
 
 优点：
@@ -77,18 +77,18 @@ SSR（服务端渲染）适合那些对首屏加载速度快和SEO有明确要�
 ## 同构渲染
 nuxt采用的同构渲染（通用渲染）结合了上面两种渲染方式优点在访问（刷新）页面时，先从服务器获取完整的html，用户可以及时看到页面，同时后续页面的交互操作由js接管。这样既保证了首屏的加载速度和SEO优化，还保留了客户端渲染的优势。
 
-![在这里插入图片描述](https://mp-af7fce00-5123-404b-a663-efef7a2e5985.cdn.bspapp.com/blog/SSR/同构渲染.png)
-![在这里插入图片描述](https://mp-af7fce00-5123-404b-a663-efef7a2e5985.cdn.bspapp.com/blog/SSR/同构渲染2.png)
+![pic3](/myBlog/nuxtRender/pic3.png)
+![pic4](/myBlog/nuxtRender/pic4.png)
 > 官方
 
 
-![在这里插入图片描述](https://mp-af7fce00-5123-404b-a663-efef7a2e5985.cdn.bspapp.com/blog/SSR/同构渲染3.png)
+![pic5](/myBlog/nuxtRender/pic5.png)
 > 图片来自b站水哥nuxt3
 
 ## 边缘渲染
 更像是一种加速渲染策略，而不是实际渲染模式，由nuxt自动完成，提升用户体验。
 
-![在这里插入图片描述](https://mp-af7fce00-5123-404b-a663-efef7a2e5985.cdn.bspapp.com/blog/SSR/边缘渲染.png)
+![pic6](/myBlog/nuxtRender/pic6.png)
 > 官方介绍
 
 

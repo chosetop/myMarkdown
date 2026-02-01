@@ -622,7 +622,7 @@ function _expandFromEnv(value) {
 const _inlineRuntimeConfig = {
   "app": {
     "baseURL": "/",
-    "buildId": "1beb83b2-3ae5-416a-8afb-811ac845e287",
+    "buildId": "22c3fcfb-e770-4552-b9fd-262ef7ea095d",
     "buildAssetsDir": "/_nuxt/",
     "cdnURL": ""
   },
@@ -694,7 +694,7 @@ const _inlineRuntimeConfig = {
     "content": {
       "locales": [],
       "defaultLocale": "",
-      "integrity": 1769919889485,
+      "integrity": 1769934357339,
       "experimental": {
         "stripQueryParameters": false,
         "advanceQuery": false,
@@ -734,10 +734,7 @@ const _inlineRuntimeConfig = {
         "tr": "prose-tr"
       },
       "highlight": {
-        "theme": {
-          "default": "github-light",
-          "dark": "github-dark"
-        },
+        "theme": "github-dark",
         "preload": [
           "javascript",
           "typescript",
@@ -791,7 +788,7 @@ const _inlineRuntimeConfig = {
   },
   "content": {
     "cacheVersion": 2,
-    "cacheIntegrity": "r1abt3ixDq",
+    "cacheIntegrity": "DHPJzl1k8c",
     "transformers": [],
     "base": "",
     "api": {
@@ -815,10 +812,7 @@ const _inlineRuntimeConfig = {
     "locales": [],
     "defaultLocale": "",
     "highlight": {
-      "theme": {
-        "default": "github-light",
-        "dark": "github-dark"
-      },
+      "theme": "github-dark",
       "preload": [
         "javascript",
         "typescript",
@@ -2216,7 +2210,7 @@ const handlers = [
   { route: '/api/_content/query/:qid/**:params', handler: _cwvH0S, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/query/:qid', handler: _cwvH0S, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/query', handler: _cwvH0S, lazy: false, middleware: false, method: "get" },
-  { route: '/api/_content/cache.1769919889485.json', handler: _gYHDQI, lazy: false, middleware: false, method: "get" },
+  { route: '/api/_content/cache.1769934357339.json', handler: _gYHDQI, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/navigation/:qid/**:params', handler: _cj9bCT, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/navigation/:qid', handler: _cj9bCT, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/navigation', handler: _cj9bCT, lazy: false, middleware: false, method: "get" },

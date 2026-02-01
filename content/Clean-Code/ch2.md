@@ -7,7 +7,7 @@ order: 2
 
 # 第 2 章 Meaningful Names 有意义的命名
 
-![](figures/ch2/2_1fig_martin.jpg)
+![](/figures/ch2/2_1fig_martin.jpg)
 
 by Tim Ottinger
 
@@ -154,7 +154,7 @@ The reader may think this a contrivance, but we have examined code where such th
 
 ## 2.4 MAKE MEANINGFUL DISTINCTIONS 做有意义的区分
 
-![](figures/ch2/2_2fig_martin.jpg)
+![](/figures/ch2/2_2fig_martin.jpg)
 
 Programmers create problems for themselves when they write code solely to satisfy a compiler or interpreter. For example, because you can’t use the same name to refer to two different things in the same scope, you might be tempted to change one name in an arbitrary way. Sometimes this is done by misspelling one, leading to the surprising situation where correcting spelling errors leads to an inability to compile.2
 
@@ -422,7 +422,7 @@ If names are too clever, they will be memorable only to people who share the aut
 
 > 如果名称太耍宝，那就只有同作者一般有幽默感的人才能记得住，而且还是在他们记得那个笑话的时候才行。谁会知道名为 HolyHandGrenade[11]的函数是用来做什么的呢？没错，这名字挺伶俐，不过 DeleteItems[12]或许是更好的名称。宁可明确，毋为好玩。
 
-![](figures/ch2/2_3fig_martin.jpg)
+![](/figures/ch2/2_3fig_martin.jpg)
 
 Cuteness in code often appears in the form of colloquialisms or slang. For example, don’t use the name whack() to mean kill(). Don’t tell little culture-dependent jokes like eatMyShorts() to mean abort().
 
@@ -615,3 +615,4 @@ People are also afraid of renaming things for fear that some other developers wi
 Follow some of these rules and see whether you don’t improve the readability of your code. If you are maintaining someone else’s code, use refactoring tools to help resolve these problems. It will pay off in the short term and continue to pay in the long run.
 
 > 不妨试试上面这些规则，看你的代码可读性是否有所提升。如果你是在维护别人写的代码，使用重构工具来解决问题。效果立竿见影，而且会持续下去。
+

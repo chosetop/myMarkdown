@@ -9,7 +9,7 @@ order: 7
 
 by Michael Feathers
 
-![](figures/ch7/103fig01.jpg)
+![](/figures/ch7/103fig01.jpg)
 
 It might seem odd to have a section about error handling in a book about clean code. Error handling is just one of those things that we all have to do when we program. Input can be abnormal and devices can fail. In short, things can go wrong, and when they do, we as programmers are responsible for making sure that our code does what it needs to do.
 
@@ -308,7 +308,7 @@ If you follow the advice in the preceding sections, you’ll end up with a good 
 
 > 如果你遵循前文提及的建议，在业务逻辑和错误处理代码之间就会有良好的区隔。大量代码会开始变得像是整洁而简朴的算法。然而，这样做却把错误检测推到了程序的边缘地带。你打包了外部 API 以抛出自己的异常，你在代码的顶端定义了一个处理器来应付任何失败了的运算。在大多数时候，这种手段很棒，不过有时你也许不愿这么做。
 
-![](figures/ch7/103fig02.jpg)
+![](/figures/ch7/103fig02.jpg)
 
 Let’s take a look at an example. Here is some awkward code that sums expenses in a billing application:
 
@@ -500,3 +500,4 @@ In most programming languages there is no good way to deal with a null that is p
 Clean code is readable, but it must also be robust. These are not conflicting goals. We can write robust clean code if we see error handling as a separate concern, something that is viewable independently of our main logic. To the degree that we are able to do that, we can reason about it independently, and we can make great strides in the maintainability of our code.
 
 > 整洁代码是可读的，但也要强固。可读与强固并不冲突。如果将错误处理隔离看待，独立于主要逻辑之外，就能写出强固而整洁的代码。做到这一步，我们就能单独处理它，也极大地提升了代码的可维护性。
+

@@ -1,32 +1,31 @@
 export default {
-  "_3LCFbV_o.js": {
+  "_BQBZNGHw.js": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "3LCFbV_o.js",
-    "name": "ContentRendererMarkdown.vue",
+    "file": "BQBZNGHw.js",
+    "name": "DocumentList",
     "imports": [
-      "node_modules/nuxt/dist/app/entry.js",
-      "_C-v3KzvZ.js",
-      "_CxYJgpPD.js",
-      "_DcB3X62g.js"
+      "_CH9mm0m9.js",
+      "node_modules/nuxt/dist/app/entry.js"
+    ],
+    "css": [
+      "DocumentList.DA5p6Wsa.css"
     ]
   },
-  "_C-v3KzvZ.js": {
-    "resourceType": "script",
-    "module": true,
+  "DocumentList.DA5p6Wsa.css": {
+    "file": "DocumentList.DA5p6Wsa.css",
+    "resourceType": "style",
     "prefetch": true,
-    "preload": true,
-    "file": "C-v3KzvZ.js",
-    "name": "index"
+    "preload": true
   },
-  "_CDlgxi6J.js": {
+  "_BtzeoQXg.js": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "CDlgxi6J.js",
+    "file": "BtzeoQXg.js",
     "name": "ProseCode.vue",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
@@ -41,31 +40,75 @@ export default {
     "prefetch": true,
     "preload": true
   },
-  "_CYr2ehc1.js": {
+  "_Bw0Gg3B8.js": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "CYr2ehc1.js",
-    "name": "v3",
+    "file": "Bw0Gg3B8.js",
+    "name": "ContentRendererMarkdown.vue",
+    "imports": [
+      "node_modules/nuxt/dist/app/entry.js",
+      "_C-v3KzvZ.js",
+      "_CxYJgpPD.js",
+      "_CXt5u2IV.js"
+    ]
+  },
+  "_C-v3KzvZ.js": {
+    "resourceType": "script",
+    "module": true,
+    "prefetch": true,
+    "preload": true,
+    "file": "C-v3KzvZ.js",
+    "name": "index"
+  },
+  "_CH9mm0m9.js": {
+    "resourceType": "script",
+    "module": true,
+    "prefetch": true,
+    "preload": true,
+    "file": "CH9mm0m9.js",
+    "name": "nuxt-link",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ]
   },
-  "_CunWZ0XO.js": {
+  "_CTQPodT-.js": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "CunWZ0XO.js",
+    "file": "CTQPodT-.js",
     "name": "navigation",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
-      "_DDB6JaJA.js",
-      "_DcB3X62g.js"
+      "_DNNQ8tAx.js",
+      "_CXt5u2IV.js"
     ],
     "dynamicImports": [
       "node_modules/@nuxt/content/dist/runtime/legacy/composables/client-db.js"
+    ]
+  },
+  "_CXt5u2IV.js": {
+    "resourceType": "script",
+    "module": true,
+    "prefetch": true,
+    "preload": true,
+    "file": "CXt5u2IV.js",
+    "name": "preview",
+    "imports": [
+      "node_modules/nuxt/dist/app/entry.js"
+    ]
+  },
+  "_Cw5qY7NJ.js": {
+    "resourceType": "script",
+    "module": true,
+    "prefetch": true,
+    "preload": true,
+    "file": "Cw5qY7NJ.js",
+    "name": "useImagePreview",
+    "imports": [
+      "_DLi8MkOE.js"
     ]
   },
   "_CxYJgpPD.js": {
@@ -76,30 +119,30 @@ export default {
     "file": "CxYJgpPD.js",
     "name": "node"
   },
-  "_DDB6JaJA.js": {
+  "_DLi8MkOE.js": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "DDB6JaJA.js",
+    "file": "DLi8MkOE.js",
+    "name": "state",
+    "imports": [
+      "node_modules/nuxt/dist/app/entry.js"
+    ]
+  },
+  "_DNNQ8tAx.js": {
+    "resourceType": "script",
+    "module": true,
+    "prefetch": true,
+    "preload": true,
+    "file": "DNNQ8tAx.js",
     "name": "query",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
-      "_DcB3X62g.js"
+      "_CXt5u2IV.js"
     ],
     "dynamicImports": [
       "node_modules/@nuxt/content/dist/runtime/legacy/composables/client-db.js"
-    ]
-  },
-  "_DcB3X62g.js": {
-    "resourceType": "script",
-    "module": true,
-    "prefetch": true,
-    "preload": true,
-    "file": "DcB3X62g.js",
-    "name": "preview",
-    "imports": [
-      "node_modules/nuxt/dist/app/entry.js"
     ]
   },
   "_DocumentList.DA5p6Wsa.css": {
@@ -109,34 +152,35 @@ export default {
     "file": "DocumentList.DA5p6Wsa.css",
     "src": "_DocumentList.DA5p6Wsa.css"
   },
-  "_Dx3mBqBy.js": {
+  "_WgRdwM0f.js": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "Dx3mBqBy.js",
-    "name": "nuxt-link",
+    "file": "WgRdwM0f.js",
+    "name": "v3",
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
     ]
   },
-  "_aIgpMxkG.js": {
+  "components/content/ProseImg.vue": {
     "resourceType": "script",
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "aIgpMxkG.js",
-    "name": "DocumentList",
+    "file": "BYo5FqQo.js",
+    "name": "ProseImg",
+    "src": "components/content/ProseImg.vue",
+    "isDynamicEntry": true,
     "imports": [
-      "_Dx3mBqBy.js",
-      "node_modules/nuxt/dist/app/entry.js"
+      "node_modules/nuxt/dist/app/entry.js",
+      "_Cw5qY7NJ.js",
+      "_DLi8MkOE.js"
     ],
-    "css": [
-      "DocumentList.DA5p6Wsa.css"
-    ]
+    "css": []
   },
-  "DocumentList.DA5p6Wsa.css": {
-    "file": "DocumentList.DA5p6Wsa.css",
+  "ProseImg.BkVO8w4z.css": {
+    "file": "ProseImg.BkVO8w4z.css",
     "resourceType": "style",
     "prefetch": true,
     "preload": true
@@ -146,21 +190,23 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "uEvz7WGT.js",
+    "file": "DOtlO77o.js",
     "name": "default",
     "src": "layouts/default.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_Dx3mBqBy.js",
       "node_modules/nuxt/dist/app/entry.js",
-      "_DDB6JaJA.js",
-      "_CunWZ0XO.js",
-      "_DcB3X62g.js"
+      "_Cw5qY7NJ.js",
+      "_CH9mm0m9.js",
+      "_DNNQ8tAx.js",
+      "_CTQPodT-.js",
+      "_DLi8MkOE.js",
+      "_CXt5u2IV.js"
     ],
     "css": []
   },
-  "default.L1yffPbA.css": {
-    "file": "default.L1yffPbA.css",
+  "default.BklLFZcd.css": {
+    "file": "default.BklLFZcd.css",
     "resourceType": "style",
     "prefetch": true,
     "preload": true
@@ -170,7 +216,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "Cd05gywk.js",
+    "file": "C5dUBqva.js",
     "name": "ContentDoc",
     "src": "node_modules/@nuxt/content/dist/runtime/components/ContentDoc.vue",
     "isDynamicEntry": true,
@@ -178,12 +224,12 @@ export default {
       "node_modules/nuxt/dist/app/entry.js",
       "node_modules/@nuxt/content/dist/runtime/components/ContentRenderer.vue",
       "node_modules/@nuxt/content/dist/runtime/components/ContentQuery.vue",
-      "_CYr2ehc1.js",
-      "_3LCFbV_o.js",
+      "_WgRdwM0f.js",
+      "_Bw0Gg3B8.js",
       "_C-v3KzvZ.js",
       "_CxYJgpPD.js",
-      "_DcB3X62g.js",
-      "_DDB6JaJA.js"
+      "_CXt5u2IV.js",
+      "_DNNQ8tAx.js"
     ]
   },
   "node_modules/@nuxt/content/dist/runtime/components/ContentList.vue": {
@@ -191,15 +237,15 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "CpsYRdab.js",
+    "file": "CMby8qcu.js",
     "name": "ContentList",
     "src": "node_modules/@nuxt/content/dist/runtime/components/ContentList.vue",
     "isDynamicEntry": true,
     "imports": [
       "node_modules/@nuxt/content/dist/runtime/components/ContentQuery.vue",
       "node_modules/nuxt/dist/app/entry.js",
-      "_DDB6JaJA.js",
-      "_DcB3X62g.js"
+      "_DNNQ8tAx.js",
+      "_CXt5u2IV.js"
     ]
   },
   "node_modules/@nuxt/content/dist/runtime/components/ContentNavigation.vue": {
@@ -207,16 +253,17 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "hoixyR0X.js",
+    "file": "D4lG7-dt.js",
     "name": "ContentNavigation",
     "src": "node_modules/@nuxt/content/dist/runtime/components/ContentNavigation.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_DDB6JaJA.js",
-      "_CunWZ0XO.js",
+      "_DNNQ8tAx.js",
+      "_CTQPodT-.js",
+      "_DLi8MkOE.js",
+      "_CH9mm0m9.js",
       "node_modules/nuxt/dist/app/entry.js",
-      "_Dx3mBqBy.js",
-      "_DcB3X62g.js"
+      "_CXt5u2IV.js"
     ]
   },
   "node_modules/@nuxt/content/dist/runtime/components/ContentQuery.vue": {
@@ -224,14 +271,14 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "BmT7huw3.js",
+    "file": "DMwvcVtj.js",
     "name": "ContentQuery",
     "src": "node_modules/@nuxt/content/dist/runtime/components/ContentQuery.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_DDB6JaJA.js",
+      "_DNNQ8tAx.js",
       "node_modules/nuxt/dist/app/entry.js",
-      "_DcB3X62g.js"
+      "_CXt5u2IV.js"
     ]
   },
   "node_modules/@nuxt/content/dist/runtime/components/ContentRenderer.vue": {
@@ -239,16 +286,16 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "CuexsnvE.js",
+    "file": "BOKSWdQu.js",
     "name": "ContentRenderer",
     "src": "node_modules/@nuxt/content/dist/runtime/components/ContentRenderer.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_3LCFbV_o.js",
+      "_Bw0Gg3B8.js",
       "node_modules/nuxt/dist/app/entry.js",
       "_C-v3KzvZ.js",
       "_CxYJgpPD.js",
-      "_DcB3X62g.js"
+      "_CXt5u2IV.js"
     ]
   },
   "node_modules/@nuxt/content/dist/runtime/components/ContentRendererMarkdown.vue": {
@@ -256,16 +303,16 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "C2amqjB-.js",
+    "file": "JE1ggShX.js",
     "name": "ContentRendererMarkdown",
     "src": "node_modules/@nuxt/content/dist/runtime/components/ContentRendererMarkdown.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_3LCFbV_o.js",
+      "_Bw0Gg3B8.js",
       "node_modules/nuxt/dist/app/entry.js",
       "_C-v3KzvZ.js",
       "_CxYJgpPD.js",
-      "_DcB3X62g.js"
+      "_CXt5u2IV.js"
     ]
   },
   "node_modules/@nuxt/content/dist/runtime/components/ContentSlot.vue": {
@@ -273,7 +320,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "BSK1n39N.js",
+    "file": "rf_xT7se.js",
     "name": "ContentSlot",
     "src": "node_modules/@nuxt/content/dist/runtime/components/ContentSlot.vue",
     "isDynamicEntry": true,
@@ -287,7 +334,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "CMRTD2oZ.js",
+    "file": "oSV_fxn3.js",
     "name": "DocumentDrivenEmpty",
     "src": "node_modules/@nuxt/content/dist/runtime/components/DocumentDrivenEmpty.vue",
     "isDynamicEntry": true,
@@ -300,7 +347,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "reDhXE2P.js",
+    "file": "DgME0UUf.js",
     "name": "DocumentDrivenNotFound",
     "src": "node_modules/@nuxt/content/dist/runtime/components/DocumentDrivenNotFound.vue",
     "isDynamicEntry": true,
@@ -313,7 +360,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "CVeKFDGg.js",
+    "file": "BHr7Mjnu.js",
     "name": "Markdown",
     "src": "node_modules/@nuxt/content/dist/runtime/components/Markdown.vue",
     "isDynamicEntry": true,
@@ -328,12 +375,12 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "DKQaNg1W.js",
+    "file": "uXKAbsbZ.js",
     "name": "ProseCode",
     "src": "node_modules/@nuxt/content/dist/runtime/components/Prose/ProseCode.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_CDlgxi6J.js",
+      "_BtzeoQXg.js",
       "node_modules/nuxt/dist/app/entry.js"
     ]
   },
@@ -342,7 +389,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "C19E8jX0.js",
+    "file": "Bpzq6f8n.js",
     "name": "ProseCodeInline",
     "src": "node_modules/@nuxt/content/dist/runtime/components/Prose/ProseCodeInline.vue",
     "isDynamicEntry": true,
@@ -355,12 +402,12 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "Z8ohL7ka.js",
+    "file": "CYnZ2jvu.js",
     "name": "ProsePre",
     "src": "node_modules/@nuxt/content/dist/runtime/components/Prose/ProsePre.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_CDlgxi6J.js",
+      "_BtzeoQXg.js",
       "node_modules/nuxt/dist/app/entry.js"
     ],
     "css": []
@@ -370,15 +417,15 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "De-7zp6M.js",
+    "file": "DHl42Qcs.js",
     "name": "client-db",
     "src": "node_modules/@nuxt/content/dist/runtime/legacy/composables/client-db.js",
     "isDynamicEntry": true,
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
-      "_DDB6JaJA.js",
+      "_DNNQ8tAx.js",
       "_C-v3KzvZ.js",
-      "_DcB3X62g.js"
+      "_CXt5u2IV.js"
     ]
   },
   "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseA.vue": {
@@ -386,12 +433,12 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "CNW2QsCz.js",
+    "file": "CbUXI-Dy.js",
     "name": "ProseA",
     "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseA.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_Dx3mBqBy.js",
+      "_CH9mm0m9.js",
       "node_modules/nuxt/dist/app/entry.js"
     ]
   },
@@ -400,7 +447,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "DPcdQV5L.js",
+    "file": "L-Ri7Khy.js",
     "name": "ProseBlockquote",
     "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseBlockquote.vue",
     "isDynamicEntry": true,
@@ -413,7 +460,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "D73gdn7g.js",
+    "file": "DOfeNap6.js",
     "name": "ProseEm",
     "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseEm.vue",
     "isDynamicEntry": true,
@@ -426,7 +473,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "5aoTM-g1.js",
+    "file": "h31AuYhl.js",
     "name": "ProseH1",
     "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseH1.vue",
     "isDynamicEntry": true,
@@ -439,7 +486,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "C9aHYIv0.js",
+    "file": "DmgAz3Xk.js",
     "name": "ProseH2",
     "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseH2.vue",
     "isDynamicEntry": true,
@@ -452,7 +499,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "8yWxqwrU.js",
+    "file": "cb3Snrjz.js",
     "name": "ProseH3",
     "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseH3.vue",
     "isDynamicEntry": true,
@@ -465,7 +512,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "DFz3OWbg.js",
+    "file": "vS3j0xNx.js",
     "name": "ProseH4",
     "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseH4.vue",
     "isDynamicEntry": true,
@@ -478,7 +525,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "DeyvEZ28.js",
+    "file": "DrPSCeD0.js",
     "name": "ProseH5",
     "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseH5.vue",
     "isDynamicEntry": true,
@@ -491,7 +538,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "BMMFBtYr.js",
+    "file": "CWXrC5xi.js",
     "name": "ProseH6",
     "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseH6.vue",
     "isDynamicEntry": true,
@@ -504,22 +551,9 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "BsjTdHWy.js",
+    "file": "D-XrGNG4.js",
     "name": "ProseHr",
     "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseHr.vue",
-    "isDynamicEntry": true,
-    "imports": [
-      "node_modules/nuxt/dist/app/entry.js"
-    ]
-  },
-  "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseImg.vue": {
-    "resourceType": "script",
-    "module": true,
-    "prefetch": true,
-    "preload": true,
-    "file": "BxnbMrC5.js",
-    "name": "ProseImg",
-    "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseImg.vue",
     "isDynamicEntry": true,
     "imports": [
       "node_modules/nuxt/dist/app/entry.js"
@@ -530,7 +564,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "BpqA6tqz.js",
+    "file": "Drma-n8o.js",
     "name": "ProseLi",
     "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseLi.vue",
     "isDynamicEntry": true,
@@ -543,7 +577,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "BBXPkgmH.js",
+    "file": "BSbvvw3O.js",
     "name": "ProseOl",
     "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseOl.vue",
     "isDynamicEntry": true,
@@ -556,7 +590,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "_58mINz8.js",
+    "file": "by3YqXPx.js",
     "name": "ProseP",
     "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseP.vue",
     "isDynamicEntry": true,
@@ -569,7 +603,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "U7kp-7tE.js",
+    "file": "BIfHr8Ka.js",
     "name": "ProseScript",
     "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseScript.vue",
     "isDynamicEntry": true,
@@ -582,7 +616,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "DIzJ46wT.js",
+    "file": "Dw9afYM7.js",
     "name": "ProseStrong",
     "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseStrong.vue",
     "isDynamicEntry": true,
@@ -595,7 +629,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "CnRdA17-.js",
+    "file": "cKGH981y.js",
     "name": "ProseTable",
     "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseTable.vue",
     "isDynamicEntry": true,
@@ -608,7 +642,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "CCupF20Q.js",
+    "file": "BuYarplS.js",
     "name": "ProseTbody",
     "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseTbody.vue",
     "isDynamicEntry": true,
@@ -621,7 +655,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "D966TT64.js",
+    "file": "BpuH8ZiT.js",
     "name": "ProseTd",
     "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseTd.vue",
     "isDynamicEntry": true,
@@ -634,7 +668,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "t2MCvrdl.js",
+    "file": "BZAyvIvy.js",
     "name": "ProseTh",
     "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseTh.vue",
     "isDynamicEntry": true,
@@ -647,7 +681,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "CRHgdSXH.js",
+    "file": "BcNRI9CO.js",
     "name": "ProseThead",
     "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseThead.vue",
     "isDynamicEntry": true,
@@ -660,7 +694,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "DjsNg7v5.js",
+    "file": "CdHa0Wcl.js",
     "name": "ProseTr",
     "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseTr.vue",
     "isDynamicEntry": true,
@@ -673,7 +707,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "BHs0fKyI.js",
+    "file": "BMKoLkcf.js",
     "name": "ProseUl",
     "src": "node_modules/@nuxtjs/mdc/dist/runtime/components/prose/ProseUl.vue",
     "isDynamicEntry": true,
@@ -686,14 +720,14 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "DlwFkYvL.js",
+    "file": "B4EF6XVT.js",
     "name": "error-404",
     "src": "node_modules/nuxt/dist/app/components/error-404.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_Dx3mBqBy.js",
+      "_CH9mm0m9.js",
       "node_modules/nuxt/dist/app/entry.js",
-      "_CYr2ehc1.js"
+      "_WgRdwM0f.js"
     ],
     "css": []
   },
@@ -708,13 +742,13 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "BZwc4fku.js",
+    "file": "Cnr0Mos4.js",
     "name": "error-500",
     "src": "node_modules/nuxt/dist/app/components/error-500.vue",
     "isDynamicEntry": true,
     "imports": [
       "node_modules/nuxt/dist/app/entry.js",
-      "_CYr2ehc1.js"
+      "_WgRdwM0f.js"
     ],
     "css": []
   },
@@ -729,7 +763,7 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "BKrt6IyX.js",
+    "file": "CrDk25s-.js",
     "name": "entry",
     "src": "node_modules/nuxt/dist/app/entry.js",
     "isEntry": true,
@@ -745,20 +779,20 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "D8BtLl6M.js",
+    "file": "CTLwGIxX.js",
     "name": "_...slug_",
     "src": "pages/[...slug].vue",
     "isDynamicEntry": true,
     "imports": [
       "node_modules/@nuxt/content/dist/runtime/components/ContentRenderer.vue",
-      "_Dx3mBqBy.js",
+      "_CH9mm0m9.js",
       "node_modules/nuxt/dist/app/entry.js",
-      "_aIgpMxkG.js",
-      "_DDB6JaJA.js",
-      "_3LCFbV_o.js",
+      "_BQBZNGHw.js",
+      "_DNNQ8tAx.js",
+      "_Bw0Gg3B8.js",
       "_C-v3KzvZ.js",
       "_CxYJgpPD.js",
-      "_DcB3X62g.js"
+      "_CXt5u2IV.js"
     ],
     "css": []
   },
@@ -773,18 +807,18 @@ export default {
     "module": true,
     "prefetch": true,
     "preload": true,
-    "file": "BmRJgXqa.js",
+    "file": "Co9DbTo-.js",
     "name": "index",
     "src": "pages/index.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_aIgpMxkG.js",
-      "_DDB6JaJA.js",
-      "_CunWZ0XO.js",
-      "_CYr2ehc1.js",
+      "_BQBZNGHw.js",
+      "_DNNQ8tAx.js",
+      "_CTQPodT-.js",
+      "_WgRdwM0f.js",
       "node_modules/nuxt/dist/app/entry.js",
-      "_Dx3mBqBy.js",
-      "_DcB3X62g.js"
+      "_CH9mm0m9.js",
+      "_CXt5u2IV.js"
     ],
     "css": []
   },

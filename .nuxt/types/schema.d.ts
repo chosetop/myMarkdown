@@ -135,11 +135,7 @@ declare module 'nuxt/schema' {
       defaultLocale: any,
 
       highlight: {
-         theme: {
-            default: string,
-
-            dark: string,
-         },
+         theme: string,
 
          preload: Array<string>,
 
@@ -398,11 +394,7 @@ declare module 'nuxt/schema' {
       },
 
       highlight: {
-         theme: {
-            default: string,
-
-            dark: string,
-         },
+         theme: string,
 
          preload: Array<string>,
 

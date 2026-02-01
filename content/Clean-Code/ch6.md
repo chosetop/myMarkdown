@@ -7,7 +7,7 @@ order: 6
 
 # 第 6 章 Objects and Data Structures 对象和数据结构
 
-![](figures/ch6/6_1fig_martin.jpg)
+![](/figures/ch6/6_1fig_martin.jpg)
 
 There is a reason that we keep our variables private. We don’t want anyone else to depend on them. We want to keep the freedom to change their type or implementation on a whim or an impulse. Why, then, do so many programmers automatically add getters and setters to their objects, exposing their private variables as if they were public?
 
@@ -269,7 +269,7 @@ Are these two snippets of code violations of the Law of Demeter? Certainly the c
 
 > 上列代码是否违反了得墨忒耳律呢？当然，模块知道 ctxt 对象包含有多个选项，每个选项中都有一个临时目录，而每个临时目录都有一个绝对路径。对于一个函数，这些知识真够丰富的。调用函数懂得如何在一大堆不同对象间浏览。
 
-![](figures/ch6/6_2fig_martin.jpg)
+![](/figures/ch6/6_2fig_martin.jpg)
 
 Whether this is a violation of Demeter depends on whether or not ctxt, Options, and ScratchDir are objects or data structures. If they are objects, then their internal structure should be hidden rather than exposed, and so knowledge of their innards is a clear violation of the Law of Demeter. On the other hand, if ctxt, Options, and ScratchDir are just data structures with no behavior, then they naturally expose their internal structure, and so Demeter does not apply.
 
@@ -423,3 +423,4 @@ Objects expose behavior and hide data. This makes it easy to add new kinds of ob
 In any given system we will sometimes want the flexibility to add new data types, and so we prefer objects for that part of the system. Other times we will want the flexibility to add new behaviors, and so in that part of the system we prefer data types and procedures. Good software developers understand these issues without prejudice and choose the approach that is best for the job at hand.
 
 > 在任何系统中，我们有时会希望能够灵活地添加新数据类型，所以更喜欢在这部分使用对象。另外一些时候，我们希望能灵活地添加新行为，这时我们更喜欢使用数据类型和过程。优秀的软件开发者不带成见地了解这种情形，并依据手边工作的性质选择其中一种手段。
+

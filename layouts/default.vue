@@ -1,5 +1,6 @@
 <template>
     <div class="app-layout">
+        <ImagePreviewModal />
         <!-- Header -->
         <header class="app-header">
             <div class="header-inner">
@@ -75,6 +76,14 @@ watch(() => route.path, () => {
     position: sticky;
     top: 0;
     z-index: 50;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+@media (prefers-color-scheme: dark) {
+    .app-header {
+        background: rgba(15, 14, 20, 0.8);
+        /* 适配暗黑模式背景，基于 #0f0e14 */
+    }
 }
 
 .header-inner {

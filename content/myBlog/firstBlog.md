@@ -26,9 +26,9 @@ date: '2025-4-17'
    **!important最高**
    
 评分机制
-![pic1](https://img.amz123.com/upload/image_cloud/202511/1762933714725240_%E4%B8%BBk.webp)
+![pic1](/myBlog/firstBlog/pic1.png)
 
-![pic2](https://i-blog.csdnimg.cn/direct/5d2d5ff89e064d8ab60dd5251cae7726.png)
+![pic2](/myBlog/firstBlog/pic2.png)
 ## 四、怎么优化css（外观和性能）？
 外观：
 1. 统一视觉规范
@@ -164,7 +164,7 @@ outer: for (let i = 0; i < 5; i++)
 ## 九、如何上传，读文件？
 
 - FileReader对象 只能访问用户明确选择的文件内容，它不能用于从用户的文件系统中按路径名读取文件。[FileReader文档](https://developer.mozilla.org/zh-CN/docs/Web/API/FileReader)
-![pic4](https://mp-af7fce00-5123-404b-a663-efef7a2e5985.cdn.bspapp.com/blog/first-blog/pic4.png)
+![pic4](/myBlog/firstBlog/pic4.png)
 ```vue
 <input type="file" id="fileInput" />
 <script>
@@ -309,7 +309,7 @@ terserOptions: {
 条件频繁切换，例如切换 tab 页、展开/收起菜单
 
 ## 十四、vuex和pinia的区别
-![pic5](https://mp-af7fce00-5123-404b-a663-efef7a2e5985.cdn.bspapp.com/blog/first-blog/pic5.png)
+![pic5](/myBlog/firstBlog/pic5.png)
 - vuex
 ```js
 // store.js
@@ -365,7 +365,7 @@ counter.increment()
 counter.asyncIncrement()
 ```
 小结：基本只有vue2用vuex，其他都用pinia
-![pic6](https://mp-af7fce00-5123-404b-a663-efef7a2e5985.cdn.bspapp.com/blog/first-blog/pic6.png)
+![pic6](/myBlog/firstBlog/pic6.png)
 
 ## 十五、如果有几百张图片，应该如何显示？
 需要考虑到：
@@ -383,7 +383,8 @@ counter.asyncIncrement()
 ```js
 <img src="image.jpg" loading="lazy" />
 ```
-![pic7](https://mp-af7fce00-5123-404b-a663-efef7a2e5985.cdn.bspapp.com/blog/first-blog/pic7.png)
+![pic7](/myBlog/firstBlog/pic7.png)
+
 
 vue插件
  ```js

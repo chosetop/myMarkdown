@@ -4,11 +4,11 @@ description: 'console.log的一些小坑'
 date: '2025-4-26'
 ---
 ## 问题
-![js-fun](https://mp-af7fce00-5123-404b-a663-efef7a2e5985.cdn.bspapp.com/blog/js-fun/js-fun.png)
+![pic1](/myBlog/jsFun/pic1.png)
 
  刷到了一张js梗图，觉得挺有意思的自己试了一下0.5+0.1和0.1+0.2，发现后者的结果其实不是整数，所以返回的是false
 
- ![console](https://mp-af7fce00-5123-404b-a663-efef7a2e5985.cdn.bspapp.com/blog/js-fun/console.png)
+ ![pic2](/myBlog/jsFun/pic2.png)
 
  那为什么会有这种不精确呢，因为js中所有的数字（Number 类型）都用 64 位的 **IEEE 754** 双精度浮点数 表示，这种方式无法精确表示大多数小数。
 
@@ -17,7 +17,7 @@ date: '2025-4-26'
 ## 原因
 
 ### IEEE 754
-![IEEE-754](https://mp-af7fce00-5123-404b-a663-efef7a2e5985.cdn.bspapp.com/blog/js-fun/IEEE-754.png)
+![pic3](/myBlog/jsFun/pic3.png)
 十进制的数字转换为二进制时可能会有无限循环小数：
 - 0.5 =  1/2 = 0.1
 - 0.25 = 1/4 = 0.01

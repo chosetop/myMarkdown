@@ -7,7 +7,7 @@ order: 4
 
 # 第 4 章 Comments 注释
 
-![](figures/ch4/4_1fig_martin.jpg)
+![](/figures/ch4/4_1fig_martin.jpg)
 
 “Don’t comment bad code—rewrite it.”—Brian W. Kernighan and P. J. Plaugher1
 
@@ -239,7 +239,7 @@ Sometimes it is useful to warn other programmers about certain consequences. For
 
 > 有时，用于警告其他程序员会出现某种后果的注释也是有用的。例如，下面的注释解释了为什么要关闭某个特定的测试用例：
 
-![](figures/ch4/4_2fig_martin.jpg)
+![](/figures/ch4/4_2fig_martin.jpg)
 
 ```java
 // Don't run unless you
@@ -1169,3 +1169,4 @@ The second argument is almost certainly necessary. It explains the rationale beh
 It’s worth thinking about. Using the square root as the iteration limit satisfies the old C and assembly language hacker in me, but I’m not convinced it’s worth the time and effort that everyone else will expend to understand it.
 
 > 这些都值得考虑。使用平方根作为循环限制，满足了我这种旧式 C 语言和汇编语言黑客，不过我可不敢说抵得上其他人为理解它而花的时间和精力。
+

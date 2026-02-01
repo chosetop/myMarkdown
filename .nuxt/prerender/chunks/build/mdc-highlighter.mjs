@@ -195,7 +195,6 @@ const bundledLangs = {
 "yml": () => import('file://C:/Users/%E7%BD%97%E6%B3%BD%E9%91%AB/Desktop/myMarkdown/node_modules/shiki/dist/langs/yaml.mjs'),
 };
 const bundledThemes = {
-"github-light": () => import('file://C:/Users/%E7%BD%97%E6%B3%BD%E9%91%AB/Desktop/myMarkdown/node_modules/shiki/dist/themes/github-light.mjs').then(r => r.default),
 "github-dark": () => import('file://C:/Users/%E7%BD%97%E6%B3%BD%E9%91%AB/Desktop/myMarkdown/node_modules/shiki/dist/themes/github-dark.mjs').then(r => r.default),
 };
 const options = {};

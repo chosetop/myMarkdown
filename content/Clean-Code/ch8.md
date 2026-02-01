@@ -9,7 +9,7 @@ order: 8
 
 by James Grenning
 
-![](figures/ch8/113fig01.jpg)
+![](/figures/ch8/113fig01.jpg)
 
 We seldom control all the software in our systems. Sometimes we buy third-party packages or use open source. Other times we depend on teams in our own company to produce components or subsystems for us. Somehow we must cleanly integrate this foreign code with our own. In this chapter we look at practices and techniques to keep the boundaries of our software clean.
 
@@ -27,7 +27,7 @@ Let’s look at java.util.Map as an example. As you can see by examining Figure 
 
 Figure 8-1 The methods of Map
 
-![](figures/ch8/114fig01.jpg)
+![](/figures/ch8/114fig01.jpg)
 
 If our application needs a Map of Sensors, you might find the sensors set up like this:
 
@@ -266,7 +266,7 @@ In Figure 8-2, you can see that we insulated the CommunicationsController classe
 
 Figure 8-2 Predicting the transmitter
 
-![](figures/ch8/119fig01.jpg)
+![](/figures/ch8/119fig01.jpg)
 
 This design also gives us a very convenient seam3 in the code for testing. Using a suitable FakeTransmitter, we can test the CommunicationsController classes. We can also create boundary tests once we have the TransmitterAPI that make sure we are using the API correctly.
 
@@ -287,3 +287,4 @@ Code at the boundaries needs clear separation and tests that define expectations
 We manage third-party boundaries by having very few places in the code that refer to them. We may wrap them as we did with Map, or we may use an ADAPTER to convert from our perfect interface to the provided interface. Either way our code speaks to us better, promotes internally consistent usage across the boundary, and has fewer maintenance points when the third-party code changes.
 
 > 我们通过代码中少数几处引用第三方边界接口的位置来管理第三方边界。可以像我们对待 Map 那样包装它们，也可以使用 ADAPTER 模式将我们的接口转换为第三方提供的接口。采用这两种方式，代码都能更好地与我们沟通，在边界两边推动内部一致的用法，当第三方代码有改动时修改点也会更少。
+
