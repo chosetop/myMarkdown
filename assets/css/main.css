@@ -1,0 +1,342 @@
+:root {
+  /* 基础配色 - 柔和紫调 (保持主题色一致但更精致) */
+  --bg-color: #fcfcfc;
+  /* 极淡的暖白，避免纯白刺眼 */
+  --bg-secondary: #f3f0f7;
+  /* 次级背景，用于侧边栏 */
+  --text-primary: #2d2438;
+  /* 深紫灰，替代纯黑 */
+  --text-secondary: #5e546b;
+  /* 柔和的次级文本 */
+  --text-tertiary: #8f859e;
+  /* 弱文本 */
+
+  --primary-color: #6d28d9;
+  /* 主色：更深邃的皇家紫 */
+  --primary-light: #8b5cf6;
+  /* 亮色：用于 hover/focus */
+  --primary-soft: #ddd6fe;
+  /* 极淡色：用于背景高亮 */
+  --primary-fade: rgba(109, 40, 217, 0.05);
+  /* 极淡透明紫 */
+
+  --border-light: #e9e5f0;
+  /* 浅边框 */
+  --border-hover: #d8b4fe;
+  /* Hover 边框 */
+
+  --code-bg: #f5f3ff;
+  --code-text: #5b21b6;
+
+  /* 阴影系统 */
+  --shadow-sm: 0 1px 2px 0 rgba(109, 40, 217, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(109, 40, 217, 0.08), 0 2px 4px -1px rgba(109, 40, 217, 0.04);
+  --shadow-lg: 0 10px 15px -3px rgba(109, 40, 217, 0.08), 0 4px 6px -2px rgba(109, 40, 217, 0.04);
+
+  /* 字体系统 */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: 'Merriweather', serif;
+  /* 用于大标题，增加文学感 */
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #0f0e14;
+    --bg-secondary: #16141d;
+    --text-primary: #ece9f2;
+    --text-secondary: #a8a0b5;
+    --text-tertiary: #6b6378;
+
+    --primary-color: #a78bfa;
+    /* 暗模式下稍微提亮 */
+    --primary-light: #c4b5fd;
+    --primary-soft: #2e2445;
+    --primary-fade: rgba(167, 139, 250, 0.1);
+
+    --border-light: #2d2a38;
+    --border-hover: #5b4e75;
+
+    --code-bg: #1e1c26;
+    --code-text: #d8b4fe;
+
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4);
+  }
+}
+
+html {
+  /* overflow-x: hidden; */
+  /* 暂时注释，测试 sticky */
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  /* overflow-x: hidden; */
+  /* 暂时注释，测试 sticky */
+}
+
+/* 滚动条美化 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-light);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-light);
+}
+
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease, border-bottom 0.2s ease;
+  position: relative;
+  word-break: break-word; /* 防止长链接撑破容器 */
+  overflow-wrap: break-word;
+}
+
+/* ---------------------------------------------------------
+   Markdown Content Styles (Prose) - Refined
+--------------------------------------------------------- */
+.prose {
+  max-width: 68ch;
+  /* 最佳阅读宽度 */
+  margin: 0 auto;
+  width: 100%;
+  /* 确保不溢出 */
+}
+
+.prose h1 {
+  font-family: var(--font-serif);
+  font-size: 2.5rem;
+  margin-top: 2rem;
+  margin-bottom: 1.5rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.prose h2 {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  margin-top: 3rem;
+  margin-bottom: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  border-bottom: 1px solid var(--border-light);
+  padding-bottom: 0.5rem;
+  letter-spacing: -0.01em;
+}
+
+.prose h3 {
+  font-size: 1.4rem;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.prose p {
+  margin-bottom: 1.5rem;
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.prose code {
+  font-family: var(--font-mono);
+  font-size: 0.875em;
+  background-color: var(--code-bg);
+  color: var(--code-text);
+  padding: 0.2em 0.4em;
+  border-radius: 4px;
+  border: 1px solid var(--primary-fade);
+  word-break: break-word;
+  /* 防止长单词溢出 */
+}
+
+.prose pre {
+  background-color: var(--code-bg);
+  padding: 1.25rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 1.5rem 0;
+  border: 1px solid var(--border-light);
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.02);
+  /* 移动端优化 */
+  max-width: 100%;
+  -webkit-overflow-scrolling: touch;
+}
+
+.prose pre code {
+  background: transparent;
+  padding: 0;
+  border: none;
+  color: var(--text-primary);
+  font-size: 0.9em;
+  /* 稍微调小代码字号 */
+}
+
+.prose blockquote {
+  border-left: 4px solid var(--primary-color);
+  background-color: var(--bg-secondary);
+  padding: 1rem 1.5rem;
+  margin: 1.5rem 0;
+  border-radius: 0 8px 8px 0;
+  color: var(--text-secondary);
+  font-style: italic;
+  font-family: var(--font-serif);
+}
+
+.prose ul,
+.prose ol {
+  padding-left: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-secondary);
+}
+
+.prose li {
+  margin-bottom: 0.5rem;
+  padding-left: 0.5rem;
+}
+
+.prose img {
+  border-radius: 8px;
+  box-shadow: var(--shadow-md);
+  margin: 2rem 0;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------------------------------------------------------
+   Layout Components
+--------------------------------------------------------- */
+.docs-layout {
+  display: grid;
+  grid-template-columns: 1fr 240px;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+.docs-content {
+  min-width: 0;
+  /* 防止 grid item 溢出 */
+}
+
+/* TOC Styling */
+.docs-toc {
+  position: sticky;
+  top: 5rem;
+  height: calc(100vh - 6rem);
+  overflow-y: auto;
+  padding-left: 1rem;
+  border-left: 1px solid var(--border-light);
+  align-self: start;
+  /* 关键：防止 Grid item 拉伸导致 sticky 失效 */
+}
+
+.toc-title {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-tertiary);
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.docs-toc ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.docs-toc a {
+  display: block;
+  padding: 0.4rem 0;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  text-decoration: none;
+  border-left: 2px solid transparent;
+  padding-left: 1rem;
+  margin-left: -1rem;
+  transition: all 0.2s ease;
+}
+
+.docs-toc a:hover {
+  color: var(--primary-color);
+  background-color: var(--primary-fade);
+  border-radius: 0 4px 4px 0;
+}
+
+.docs-toc a.active {
+  color: var(--primary-color);
+  border-left-color: var(--primary-color);
+  font-weight: 600;
+  background-color: var(--primary-fade);
+  border-radius: 0 4px 4px 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 1024px) {
+  .docs-layout {
+    grid-template-columns: 1fr;
+    padding: 0;
+    /* 移除外层 padding，由 app-main 控制 */
+    gap: 0;
+  }
+
+  .docs-toc {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .prose h1 {
+    font-size: 2rem;
+    /* 移动端调小标题 */
+    margin-top: 1rem;
+  }
+
+  .prose h2 {
+    font-size: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .prose p {
+    font-size: 1rem;
+    /* 移动端正文稍微调小 */
+  }
+
+  .prose blockquote {
+    padding: 0.75rem 1rem;
+    /* 减少内边距 */
+  }
+
+  /* 确保表格横向滚动 */
+  .prose table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}

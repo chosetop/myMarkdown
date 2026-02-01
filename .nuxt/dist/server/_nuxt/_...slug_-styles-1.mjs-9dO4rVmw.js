@@ -1,0 +1,5 @@
+const ____slug__vue_vue_type_style_index_0_scoped_dc5d594b_lang = ".doc-meta[data-v-dc5d594b]{border-bottom:1px solid var(--border-color);color:#888;font-size:.9rem;margin-bottom:2rem;padding-bottom:1rem}.docs-nav[data-v-dc5d594b]{display:flex;justify-content:space-between;margin-top:4rem}.nav-item[data-v-dc5d594b]{border:1px solid var(--border-color);border-radius:8px;display:flex;flex-direction:column;max-width:45%;padding:1rem;text-decoration:none;transition:border-color .2s}.nav-item[data-v-dc5d594b]:hover{border-color:var(--primary-color)}.nav-label[data-v-dc5d594b]{color:#888;font-size:.8rem;margin-bottom:.25rem}.nav-title[data-v-dc5d594b]{color:var(--primary-color);font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.next[data-v-dc5d594b]{margin-left:auto;text-align:right}.docs-toc .active[data-v-dc5d594b]{border-left:2px solid var(--primary-color);color:var(--primary-color);font-weight:600;margin-left:-.5rem;padding-left:.5rem}.not-found[data-v-dc5d594b]{padding:4rem 0;text-align:center}";
+export {
+  ____slug__vue_vue_type_style_index_0_scoped_dc5d594b_lang as default
+};
+//# sourceMappingURL=_...slug_-styles-1.mjs-9dO4rVmw.js.map

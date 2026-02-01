@@ -1,0 +1,568 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>:root{--bg-color:#fcfcfc;--bg-secondary:#f3f0f7;--text-primary:#2d2438;--text-secondary:#5e546b;--text-tertiary:#8f859e;--primary-color:#6d28d9;--primary-light:#8b5cf6;--primary-soft:#ddd6fe;--primary-fade:rgba(109,40,217,.05);--border-light:#e9e5f0;--border-hover:#d8b4fe;--code-bg:#f5f3ff;--code-text:#5b21b6;--shadow-sm:0 1px 2px 0 rgba(109,40,217,.05);--shadow-md:0 4px 6px -1px rgba(109,40,217,.08),0 2px 4px -1px rgba(109,40,217,.04);--shadow-lg:0 10px 15px -3px rgba(109,40,217,.08),0 4px 6px -2px rgba(109,40,217,.04);--font-sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;--font-serif:"Merriweather",serif;--font-mono:"JetBrains Mono","Fira Code",monospace}@media(prefers-color-scheme:dark){:root{--bg-color:#0f0e14;--bg-secondary:#16141d;--text-primary:#ece9f2;--text-secondary:#a8a0b5;--text-tertiary:#6b6378;--primary-color:#a78bfa;--primary-light:#c4b5fd;--primary-soft:#2e2445;--primary-fade:rgba(167,139,250,.1);--border-light:#2d2a38;--border-hover:#5b4e75;--code-bg:#1e1c26;--code-text:#d8b4fe;--shadow-sm:0 1px 2px 0 rgba(0,0,0,.3);--shadow-md:0 4px 6px -1px rgba(0,0,0,.4);--shadow-lg:0 10px 15px -3px rgba(0,0,0,.4)}}body{background-color:var(--bg-color);color:var(--text-primary);font-family:var(--font-sans);line-height:1.7;margin:0;-webkit-font-smoothing:antialiased;transition:background-color .3s ease,color .3s ease}::-webkit-scrollbar{height:6px;width:6px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:var(--border-light);border-radius:3px}::-webkit-scrollbar-thumb:hover{background:var(--primary-light)}a{color:var(--primary-color);font-weight:500;overflow-wrap:break-word;position:relative;text-decoration:none;transition:color .2s ease,border-bottom .2s ease;word-break:break-word}.prose{margin:0 auto;max-width:68ch;width:100%}.prose h1{font-size:2.5rem;font-weight:800;letter-spacing:-.02em;line-height:1.2;margin-bottom:1.5rem;margin-top:2rem}.prose h1,.prose h2{color:var(--text-primary);font-family:var(--font-serif)}.prose h2{border-bottom:1px solid var(--border-light);font-size:1.75rem;font-weight:700;letter-spacing:-.01em;margin-bottom:1.25rem;margin-top:3rem;padding-bottom:.5rem}.prose h3{color:var(--text-primary);font-size:1.4rem;font-weight:600;margin-bottom:1rem;margin-top:2rem}.prose p{color:var(--text-secondary);font-size:1.05rem;line-height:1.8;margin-bottom:1.5rem}.prose code{border:1px solid var(--primary-fade);border-radius:4px;color:var(--code-text);font-family:var(--font-mono);font-size:.875em;padding:.2em .4em;word-break:break-word}.prose code,.prose pre{background-color:var(--code-bg)}.prose pre{border:1px solid var(--border-light);border-radius:8px;box-shadow:inset 0 2px 4px #00000005;margin:1.5rem 0;max-width:100%;overflow-x:auto;padding:1.25rem;-webkit-overflow-scrolling:touch}.prose pre code{background:transparent;border:none;color:var(--text-primary);font-size:.9em;padding:0}.prose blockquote{background-color:var(--bg-secondary);border-left:4px solid var(--primary-color);border-radius:0 8px 8px 0;color:var(--text-secondary);font-family:var(--font-serif);font-style:italic;margin:1.5rem 0;padding:1rem 1.5rem}.prose ol,.prose ul{color:var(--text-secondary);margin-bottom:1.5rem;padding-left:1.5rem}.prose li{margin-bottom:.5rem;padding-left:.5rem}.prose img{border-radius:8px;box-shadow:var(--shadow-md);height:auto;margin:2rem 0;max-width:100%}.docs-layout{display:grid;gap:3rem;grid-template-columns:1fr 240px;margin:0 auto;max-width:1200px;padding:0 1.5rem}.docs-content{min-width:0}.docs-toc{align-self:start;border-left:1px solid var(--border-light);height:calc(100vh - 6rem);overflow-y:auto;padding-left:1rem;position:sticky;top:5rem}.toc-title{color:var(--text-tertiary);font-size:.75rem;font-weight:700;letter-spacing:.1em;margin-bottom:1rem;text-transform:uppercase}.docs-toc ul{list-style:none;margin:0;padding:0}.docs-toc a{border-left:2px solid transparent;color:var(--text-secondary);display:block;font-size:.9rem;margin-left:-1rem;padding:.4rem 0 .4rem 1rem;text-decoration:none;transition:all .2s ease}.docs-toc a:hover{border-radius:0 4px 4px 0}.docs-toc a.active,.docs-toc a:hover{background-color:var(--primary-fade);color:var(--primary-color)}.docs-toc a.active{border-left-color:var(--primary-color);border-radius:0 4px 4px 0;font-weight:600}@media(max-width:1024px){.docs-layout{gap:0;grid-template-columns:1fr;padding:0}.docs-toc{display:none}}@media(max-width:768px){.prose h1{font-size:2rem;margin-top:1rem}.prose h2{font-size:1.5rem;margin-top:2rem}.prose p{font-size:1rem}.prose blockquote{padding:.75rem 1rem}.prose table{display:block;overflow-x:auto;width:100%;-webkit-overflow-scrolling:touch}}</style>
+<style>.app-layout[data-v-942c3d7f]{background-color:var(--bg-color);display:flex;flex-direction:column;min-height:100vh}.app-header[data-v-942c3d7f]{-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);background:#fffc;border-bottom:1px solid var(--border-light);height:64px;position:sticky;top:0;z-index:50}.header-inner[data-v-942c3d7f]{height:100%;margin:0 auto;max-width:1400px;padding:0 1.5rem}.header-inner[data-v-942c3d7f],.logo[data-v-942c3d7f]{align-items:center;display:flex}.logo[data-v-942c3d7f]{color:var(--text-primary);font-size:1.25rem;font-weight:800;gap:.5rem;letter-spacing:-.02em;text-decoration:none}.logo-icon[data-v-942c3d7f]{color:var(--primary-color);font-size:1.5rem}.header-nav[data-v-942c3d7f]{align-items:center;display:flex;gap:1.5rem;margin-left:auto}.nav-link[data-v-942c3d7f]{color:var(--text-secondary);font-size:.95rem;font-weight:500;transition:color .2s}.nav-link[data-v-942c3d7f]:hover{color:var(--primary-color)}.app-body[data-v-942c3d7f]{display:flex;flex:1;margin:0 auto;max-width:1400px;width:100%}.app-main[data-v-942c3d7f]{display:flex;flex:1;flex-direction:column;min-width:0;padding:3rem}.app-footer[data-v-942c3d7f]{color:var(--text-tertiary);font-size:.85rem;margin-top:auto;padding-bottom:2rem;padding-top:4rem;text-align:center}.footer-divider[data-v-942c3d7f]{background:var(--border-light);height:2px;margin:0 auto 1.5rem;width:40px}.menu-toggle[data-v-942c3d7f]{background:none;border:none;color:var(--text-primary);cursor:pointer;display:none;margin-right:.5rem;padding:.5rem}.hamburger[data-v-942c3d7f]{background:currentColor;display:block;height:2px;position:relative;width:20px}.hamburger[data-v-942c3d7f]:after,.hamburger[data-v-942c3d7f]:before{background:inherit;content:"";height:100%;left:0;position:absolute;width:100%}.hamburger[data-v-942c3d7f]:before{top:-6px}.hamburger[data-v-942c3d7f]:after{bottom:-6px}.sidebar-overlay[data-v-942c3d7f]{-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);background:#0003;bottom:0;display:none;left:0;position:fixed;right:0;top:64px;z-index:40}@media(max-width:768px){.menu-toggle[data-v-942c3d7f]{display:block}.app-main[data-v-942c3d7f]{padding:1.5rem}.sidebar-overlay[data-v-942c3d7f]{display:block}}</style>
+<style>.sidebar[data-v-5f39bd9a]{align-self:start;background-color:var(--bg-secondary);border-right:1px solid var(--border-light);height:calc(100vh - 64px);overflow-y:auto;padding:2rem 1.5rem;position:sticky;top:64px;width:280px}.nav-header[data-v-5f39bd9a]{color:var(--text-tertiary);font-size:.75rem;font-weight:700;letter-spacing:.1em;margin-bottom:1.5rem;padding-left:.75rem;text-transform:uppercase}@media(max-width:768px){.sidebar[data-v-5f39bd9a]{background-color:var(--bg-color);bottom:0;box-shadow:var(--shadow-lg);height:auto;left:0;max-width:320px;position:fixed;top:64px;transform:translate(-100%);transition:transform .3s cubic-bezier(.25,.8,.25,1);width:85%;z-index:50}.sidebar.open[data-v-5f39bd9a]{transform:translate(0)}}</style>
+<style>.doc-meta[data-v-dc5d594b]{border-bottom:1px solid var(--border-color);color:#888;font-size:.9rem;margin-bottom:2rem;padding-bottom:1rem}.docs-nav[data-v-dc5d594b]{display:flex;justify-content:space-between;margin-top:4rem}.nav-item[data-v-dc5d594b]{border:1px solid var(--border-color);border-radius:8px;display:flex;flex-direction:column;max-width:45%;padding:1rem;text-decoration:none;transition:border-color .2s}.nav-item[data-v-dc5d594b]:hover{border-color:var(--primary-color)}.nav-label[data-v-dc5d594b]{color:#888;font-size:.8rem;margin-bottom:.25rem}.nav-title[data-v-dc5d594b]{color:var(--primary-color);font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.next[data-v-dc5d594b]{margin-left:auto;text-align:right}.docs-toc .active[data-v-dc5d594b]{border-left:2px solid var(--primary-color);color:var(--primary-color);font-weight:600;margin-left:-.5rem;padding-left:.5rem}.not-found[data-v-dc5d594b]{padding:4rem 0;text-align:center}</style>
+<style>.nav-list[data-v-3cf6c4da]{list-style:none;margin:0;padding:0}.nav-item-row[data-v-3cf6c4da]{align-items:center;display:flex;justify-content:space-between}.nav-link[data-v-3cf6c4da]{border-left:2px solid transparent;border-radius:6px;color:var(--text-secondary);display:block;flex:1;font-size:.9rem;font-weight:500;padding:.5rem .75rem;text-decoration:none;transition:all .2s ease}.nav-link.active[data-v-3cf6c4da],.nav-link[data-v-3cf6c4da]:hover{background-color:var(--primary-fade);color:var(--primary-color)}.nav-link.active[data-v-3cf6c4da]{border-left-color:var(--primary-color);font-weight:600}.toggle-btn[data-v-3cf6c4da]{align-items:center;background:none;border:none;color:var(--text-tertiary);cursor:pointer;display:flex;justify-content:center;padding:.5rem;transition:transform .2s ease}.toggle-btn[data-v-3cf6c4da]:hover{color:var(--primary-color)}.arrow[data-v-3cf6c4da]{display:inline-block;font-size:1.2rem;line-height:1}.rotated .arrow[data-v-3cf6c4da]{transform:rotate(90deg)}.sub-nav-wrapper[data-v-3cf6c4da]{margin-bottom:.25rem;margin-top:.25rem;padding-left:1rem;position:relative}.sub-nav-wrapper[data-v-3cf6c4da]:before{background-color:var(--border-light);bottom:0;content:"";left:.75rem;position:absolute;top:0;width:1px}</style>
+<style>.floating-controls[data-v-438335de]{bottom:2rem;display:flex;flex-direction:column;gap:.75rem;position:fixed;right:2rem;z-index:1000}.control-btn[data-v-438335de]{align-items:center;background-color:var(--bg-color);border:1px solid var(--border-light);border-radius:12px;box-shadow:var(--shadow-md);color:var(--text-primary);cursor:pointer;display:flex;font-size:1.1rem;height:44px;justify-content:center;transition:all .2s cubic-bezier(.25,.8,.25,1);width:44px;z-index:1002}.control-btn[data-v-438335de]:hover{background-color:var(--primary-color);border-color:var(--primary-color);box-shadow:var(--shadow-lg);color:#fff;transform:translateY(-2px)}.toc-popup[data-v-438335de]{background:var(--bg-color);border:1px solid var(--border-light);border-radius:16px;bottom:60px;box-shadow:var(--shadow-lg);display:flex;flex-direction:column;max-height:60vh;overflow:hidden;position:absolute;right:0;transform-origin:bottom right;width:320px;z-index:1002}.toc-overlay[data-v-438335de]{display:none}@media(max-width:768px){.floating-controls[data-v-438335de]{bottom:1.5rem;right:1rem}.toc-popup[data-v-438335de]{border:none;border-radius:16px 16px 0 0;border-top:1px solid var(--border-light);box-shadow:0 -4px 20px #0000001a;max-height:70vh;top:auto;transform-origin:bottom center;width:100%}.toc-overlay[data-v-438335de],.toc-popup[data-v-438335de]{bottom:0;left:0;position:fixed;right:0}.toc-overlay[data-v-438335de]{-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);background:#0000004d;display:block;top:0;z-index:1001}}.scale-up-enter-active[data-v-438335de],.scale-up-leave-active[data-v-438335de]{transition:all .3s cubic-bezier(.16,1,.3,1)}.scale-up-enter-from[data-v-438335de],.scale-up-leave-to[data-v-438335de]{opacity:0;transform:scale(.9) translateY(10px)}@media(max-width:768px){.scale-up-enter-from[data-v-438335de],.scale-up-leave-to[data-v-438335de]{opacity:1;transform:translateY(100%)}}.toc-header[data-v-438335de]{align-items:center;background:var(--bg-secondary);border-bottom:1px solid var(--border-light);display:flex;justify-content:space-between;padding:1rem 1.25rem}.toc-header h3[data-v-438335de]{color:var(--text-secondary);font-size:.85rem;font-weight:700;letter-spacing:.05em;margin:0;text-transform:uppercase}.close-btn[data-v-438335de]{background:none;border:none;border-radius:4px;color:var(--text-tertiary);cursor:pointer;font-size:1rem;padding:4px;transition:all .2s}.close-btn[data-v-438335de]:hover{background:#0000000d;color:var(--text-primary)}.toc-body[data-v-438335de]{overflow-y:auto;padding:1rem 1.25rem calc(1rem + env(safe-area-inset-bottom))}.toc-body ul[data-v-438335de]{list-style:none;margin:0;padding:0}.toc-body li[data-v-438335de]{margin-bottom:.25rem}.toc-body a[data-v-438335de]{border-radius:6px;color:var(--text-secondary);display:block;font-size:.9rem;line-height:1.4;padding:.35rem .5rem;text-decoration:none;transition:all .2s}.toc-body a.active[data-v-438335de],.toc-body a[data-v-438335de]:hover{background:var(--primary-fade);color:var(--primary-color)}.toc-body a.active[data-v-438335de]{font-weight:600}.toc-body ul ul[data-v-438335de]{border-left:1px solid var(--border-light);margin-left:.5rem;margin-top:.1rem;padding-left:.75rem}</style>
+<style>pre code .line{display:block;min-height:1rem}</style>
+<link rel="stylesheet" href="/_nuxt/DocumentList.DA5p6Wsa.css" crossorigin>
+<link rel="stylesheet" href="/_nuxt/ProsePre.B_fgAJq0.css" crossorigin>
+<link rel="preload" as="fetch" crossorigin="anonymous" href="/clean-code/ch15/_payload.json?1beb83b2-3ae5-416a-8afb-811ac845e287">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/BKrt6IyX.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/uEvz7WGT.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/Dx3mBqBy.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/DDB6JaJA.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/DcB3X62g.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/CunWZ0XO.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/D8BtLl6M.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/CuexsnvE.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/3LCFbV_o.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/C-v3KzvZ.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/CxYJgpPD.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/aIgpMxkG.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/C2amqjB-.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/5aoTM-g1.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/_58mINz8.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/BxnbMrC5.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/BBXPkgmH.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/BpqA6tqz.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/Z8ohL7ka.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/CDlgxi6J.js">
+<link rel="modulepreload" as="script" crossorigin href="/_nuxt/DKQaNg1W.js">
+<link rel="preload" as="fetch" fetchpriority="low" crossorigin="anonymous" href="/_nuxt/builds/meta/1beb83b2-3ae5-416a-8afb-811ac845e287.json">
+<script type="module" src="/_nuxt/BKrt6IyX.js" crossorigin></script>
+<link rel="prefetch" as="script" crossorigin href="/_nuxt/DlwFkYvL.js">
+<link rel="prefetch" as="script" crossorigin href="/_nuxt/CYr2ehc1.js">
+<link rel="prefetch" as="script" crossorigin href="/_nuxt/BZwc4fku.js"></head><body><div id="__nuxt"><div class="app-layout" data-v-942c3d7f><header class="app-header" data-v-942c3d7f><div class="header-inner" data-v-942c3d7f><button class="menu-toggle" aria-label="Toggle Menu" data-v-942c3d7f><span class="hamburger" data-v-942c3d7f></span></button><a href="/" class="logo" data-v-942c3d7f><span class="logo-icon" data-v-942c3d7f>✦</span><span class="logo-text" data-v-942c3d7f>Docs</span></a><nav class="header-nav" data-v-942c3d7f><a href="/" class="nav-link" data-v-942c3d7f>Home</a><a href="https://github.com/chosetop" target="_blank" class="nav-link icon-only" title="GitHub" data-v-942c3d7f><span class="github-icon" data-v-942c3d7f>GitHub</span></a></nav></div></header><div class="app-body" data-v-942c3d7f><aside class="sidebar" data-v-942c3d7f data-v-5f39bd9a><nav class="sidebar-nav" data-v-5f39bd9a><div class="nav-header" data-v-5f39bd9a>Documentation</div><ul class="nav-list" data-v-5f39bd9a data-v-3cf6c4da><!--[--><li data-v-3cf6c4da><div class="nav-item-row" data-v-3cf6c4da><a href="/clean-code" class="nav-link" data-v-3cf6c4da>Clean Code</a><button class="rotated toggle-btn" data-v-3cf6c4da><span class="arrow" data-v-3cf6c4da>›</span></button></div><div class="sub-nav-wrapper" data-v-3cf6c4da><ul class="nav-list" data-v-3cf6c4da data-v-3cf6c4da><!--[--><li data-v-3cf6c4da><div class="nav-item-row" data-v-3cf6c4da><a href="/clean-code/ch1" class="nav-link" data-v-3cf6c4da>第 1 章 Clean Code 整洁代码</a><!----></div><!----></li><li data-v-3cf6c4da><div class="nav-item-row" data-v-3cf6c4da><a href="/clean-code/ch2" class="nav-link" data-v-3cf6c4da>第 2 章 Meaningful Names 有意义的命名</a><!----></div><!----></li><li data-v-3cf6c4da><div class="nav-item-row" data-v-3cf6c4da><a href="/clean-code/ch3" class="nav-link" data-v-3cf6c4da>第 3 章 Functions 函数</a><!----></div><!----></li><li data-v-3cf6c4da><div class="nav-item-row" data-v-3cf6c4da><a href="/clean-code/ch4" class="nav-link" data-v-3cf6c4da>第 4 章 Comments 注释</a><!----></div><!----></li><li data-v-3cf6c4da><div class="nav-item-row" data-v-3cf6c4da><a href="/clean-code/ch5" class="nav-link" data-v-3cf6c4da>第 5 章 Formatting 格式</a><!----></div><!----></li><li data-v-3cf6c4da><div class="nav-item-row" data-v-3cf6c4da><a href="/clean-code/ch6" class="nav-link" data-v-3cf6c4da>第 6 章 Objects and Data Structures 对象和数据结构</a><!----></div><!----></li><li data-v-3cf6c4da><div class="nav-item-row" data-v-3cf6c4da><a href="/clean-code/ch7" class="nav-link" data-v-3cf6c4da>第 7 章 Error Handling 错误处理</a><!----></div><!----></li><li data-v-3cf6c4da><div class="nav-item-row" data-v-3cf6c4da><a href="/clean-code/ch8" class="nav-link" data-v-3cf6c4da>第 8 章 Boundaries 边界</a><!----></div><!----></li><li data-v-3cf6c4da><div class="nav-item-row" data-v-3cf6c4da><a href="/clean-code/ch9" class="nav-link" data-v-3cf6c4da>第 9 章 Unit Tests</a><!----></div><!----></li><li data-v-3cf6c4da><div class="nav-item-row" data-v-3cf6c4da><a href="/clean-code/ch10" class="nav-link" data-v-3cf6c4da>第 10 章 Classes</a><!----></div><!----></li><li data-v-3cf6c4da><div class="nav-item-row" data-v-3cf6c4da><a href="/clean-code/ch11" class="nav-link" data-v-3cf6c4da>第 11 章 Systems</a><!----></div><!----></li><li data-v-3cf6c4da><div class="nav-item-row" data-v-3cf6c4da><a href="/clean-code/ch12" class="nav-link" data-v-3cf6c4da>第 12 章 Emergence</a><!----></div><!----></li><li data-v-3cf6c4da><div class="nav-item-row" data-v-3cf6c4da><a href="/clean-code/ch13" class="nav-link" data-v-3cf6c4da>第 13 章 Concurrency</a><!----></div><!----></li><li data-v-3cf6c4da><div class="nav-item-row" data-v-3cf6c4da><a href="/clean-code/ch14" class="nav-link" data-v-3cf6c4da>第 14 章 Successive Refinement</a><!----></div><!----></li><li data-v-3cf6c4da><div class="nav-item-row" data-v-3cf6c4da><a aria-current="page" href="/clean-code/ch15" class="active router-link-exact-active nav-link" data-v-3cf6c4da>第 15 章 JUnit Internals</a><!----></div><!----></li><li data-v-3cf6c4da><div class="nav-item-row" data-v-3cf6c4da><a href="/clean-code/ch16" class="nav-link" data-v-3cf6c4da>第 16 章 Refactoring SerialDate</a><!----></div><!----></li><li data-v-3cf6c4da><div class="nav-item-row" data-v-3cf6c4da><a href="/clean-code/ch17" class="nav-link" data-v-3cf6c4da>第 17 章 Smells and Heuristics</a><!----></div><!----></li><!--]--></ul></div></li><li data-v-3cf6c4da><div class="nav-item-row" data-v-3cf6c4da><a href="/myblog" class="nav-link" data-v-3cf6c4da>Myblog</a><button class="toggle-btn" data-v-3cf6c4da><span class="arrow" data-v-3cf6c4da>›</span></button></div><!----></li><!--]--></ul></nav></aside><!----><main class="app-main" data-v-942c3d7f><!--[--><main data-v-dc5d594b><div class="docs-layout" data-v-dc5d594b><article class="docs-content" data-v-dc5d594b><div class="prose" data-v-dc5d594b><h1 data-v-dc5d594b>第 15 章 JUnit Internals</h1><div class="doc-meta" data-v-dc5d594b><time data-v-dc5d594b>2024年2月2日</time></div><div data-v-dc5d594b><h1 id="第-15-章-junit-internals"><!--[-->第 15 章 JUnit Internals<!--]--></h1><p><!--[--><img src="figures/ch15/15_1fig_martin.jpg" alt><!--]--></p><p><!--[-->JUnit is one of the most famous of all Java frameworks. As frameworks go, it is simple in conception, precise in definition, and elegant in implementation. But what does the code look like? In this chapter we’ll critique an example drawn from the JUnit framework.<!--]--></p><p><!--[-->THE JUNIT FRAMEWORK
+JUnit has had many authors, but it began with Kent Beck and Eric Gamma together on a plane to Atlanta. Kent wanted to learn Java, and Eric wanted to learn about Kent’s Smalltalk testing framework. “What could be more natural to a couple of geeks in cramped quarters than to pull out our laptops and start coding?”1 After three hours of high-altitude work, they had written the basics of JUnit.<!--]--></p><ol><!--[--><li><!--[-->JUnit Pocket Guide, Kent Beck, O’Reilly, 2004, p. 43.<!--]--></li><!--]--></ol><p><!--[-->The module we’ll look at is the clever bit of code that helps identify string comparison errors. This module is called ComparisonCompactor. Given two strings that differ, such as ABCDE and ABXDE, it will expose the difference by generating a string such as &lt;…B<span>X</span>D…&gt;.<!--]--></p><p><!--[-->I could explain it further, but the test cases do a better job. So take a look at Listing 15-1 and you will understand the requirements of this module in depth. While you are at it, critique the structure of the tests. Could they be simpler or more obvious?<!--]--></p><p><!--[-->Listing 15-1 ComparisonCompactorTest.java<!--]--></p><!--[--><pre class="language-java shiki shiki-themes github-light github-dark" style=""><!--[--><code><span class="line" line="1"><span>   package junit.tests.framework;
+</span></span><span class="line" line="2"><span>   import junit.framework.ComparisonCompactor;
+</span></span><span class="line" line="3"><span>   import junit.framework.TestCase;
+</span></span><span class="line" line="4"><span> 
+</span></span><span class="line" line="5"><span>   public class ComparisonCompactorTest extends TestCase {
+</span></span><span class="line" line="6"><span> 
+</span></span><span class="line" line="7"><span>     public void testMessage() {
+</span></span><span class="line" line="8"><span>       String failure= new ComparisonCompactor(0, “b”, “c”).compact(“a”);
+</span></span><span class="line" line="9"><span>       assertTrue(“a expected:&lt;[b]&gt; but was:&lt;[c]&gt;”.equals(failure));
+</span></span><span class="line" line="10"><span>     }
+</span></span><span class="line" line="11"><span> 
+</span></span><span class="line" line="12"><span>     public void testStartSame() {
+</span></span><span class="line" line="13"><span>       String failure= new ComparisonCompactor(1, “ba”, “bc”).compact(null);
+</span></span><span class="line" line="14"><span>       assertEquals(“expected:&lt;b[a]&gt; but was:&lt;b[c]&gt;”, failure);
+</span></span><span class="line" line="15"><span>     }
+</span></span><span class="line" line="16"><span> 
+</span></span><span class="line" line="17"><span>     public void testEndSame() {
+</span></span><span class="line" line="18"><span>       String failure= new ComparisonCompactor(1, “ab”, “cb”).compact(null);
+</span></span><span class="line" line="19"><span>       assertEquals(“expected:&lt;[a]b&gt; but was:&lt;[c]b&gt;”, failure);
+</span></span><span class="line" line="20"><span>     }
+</span></span><span class="line" line="21"><span> 
+</span></span><span class="line" line="22"><span>     public void testSame() {
+</span></span><span class="line" line="23"><span>       String failure= new ComparisonCompactor(1, “ab”, “ab”).compact(null);
+</span></span><span class="line" line="24"><span>       assertEquals(“expected:&lt;ab&gt; but was:&lt;ab&gt;”, failure);
+</span></span><span class="line" line="25"><span>     }
+</span></span><span class="line" line="26"><span> 
+</span></span><span class="line" line="27"><span>     public void testNoContextStartAndEndSame() {
+</span></span><span class="line" line="28"><span>       String failure= new ComparisonCompactor(0, “abc”, “adc”).compact(null);
+</span></span><span class="line" line="29"><span>       assertEquals(“expected:&lt;…[b]…&gt; but was:&lt;…[d]…&gt;”, failure);
+</span></span><span class="line" line="30"><span>     }
+</span></span><span class="line" line="31"><span>     public void testStartAndEndContext() {
+</span></span><span class="line" line="32"><span>       String failure= new ComparisonCompactor(1, “abc”, “adc”).compact(null);
+</span></span><span class="line" line="33"><span>       assertEquals(“expected:&lt;a[b]c&gt; but was:&lt;a[d]c&gt;”, failure);
+</span></span><span class="line" line="34"><span>     }
+</span></span><span class="line" line="35"><span>  
+</span></span><span class="line" line="36"><span>     public void testStartAndEndContextWithEllipses() {
+</span></span><span class="line" line="37"><span>       String failure= 
+</span></span><span class="line" line="38"><span>    new ComparisonCompactor(1, “abcde”, “abfde”).compact(null);
+</span></span><span class="line" line="39"><span>       assertEquals(“expected:&lt;…b[c]d…&gt; but was:&lt;…b[f]d…&gt;”, failure);
+</span></span><span class="line" line="40"><span>     }
+</span></span><span class="line" line="41"><span> 
+</span></span><span class="line" line="42"><span>     public void testComparisonErrorStartSameComplete() {
+</span></span><span class="line" line="43"><span>       String failure= new ComparisonCompactor(2, “ab”, “abc”).compact(null);
+</span></span><span class="line" line="44"><span>       assertEquals(“expected:&lt;ab[]&gt; but was:&lt;ab[c]&gt;”, failure);
+</span></span><span class="line" line="45"><span>     }
+</span></span><span class="line" line="46"><span> 
+</span></span><span class="line" line="47"><span>     public void testComparisonErrorEndSameComplete() {
+</span></span><span class="line" line="48"><span>       String failure= new ComparisonCompactor(0, “bc”, “abc”).compact(null);
+</span></span><span class="line" line="49"><span>       assertEquals(“expected:&lt;[]…&gt; but was:&lt;[a]…&gt;”, failure);
+</span></span><span class="line" line="50"><span>     }
+</span></span><span class="line" line="51"><span> 
+</span></span><span class="line" line="52"><span>     public void testComparisonErrorEndSameCompleteContext() {
+</span></span><span class="line" line="53"><span>       String failure= new ComparisonCompactor(2, “bc”, “abc”).compact(null);
+</span></span><span class="line" line="54"><span>       assertEquals(“expected:&lt;[]bc&gt; but was:&lt;[a]bc&gt;”, failure);
+</span></span><span class="line" line="55"><span>     }
+</span></span><span class="line" line="56"><span> 
+</span></span><span class="line" line="57"><span>     public void testComparisonErrorOverlapingMatches() {
+</span></span><span class="line" line="58"><span>       String failure= new ComparisonCompactor(0, “abc”, “abbc”).compact(null);
+</span></span><span class="line" line="59"><span>       assertEquals(“expected:&lt;…[]…&gt; but was:&lt;…[b]…&gt;”, failure);
+</span></span><span class="line" line="60"><span>   }
+</span></span><span class="line" line="61"><span> 
+</span></span><span class="line" line="62"><span>     public void testComparisonErrorOverlapingMatchesContext() {
+</span></span><span class="line" line="63"><span>       String failure= new ComparisonCompactor(2, “abc”, “abbc”).compact(null);
+</span></span><span class="line" line="64"><span>       assertEquals(“expected:&lt;ab[]c&gt; but was:&lt;ab[b]c&gt;”, failure);
+</span></span><span class="line" line="65"><span>     }
+</span></span><span class="line" line="66"><span> 
+</span></span><span class="line" line="67"><span>     public void testComparisonErrorOverlapingMatches2() {
+</span></span><span class="line" line="68"><span>       String failure= new ComparisonCompactor(0, “abcdde”,
+</span></span><span class="line" line="69"><span>“abcde”).compact(null);
+</span></span><span class="line" line="70"><span>       assertEquals(“expected:&lt;…[d]…&gt; but was:&lt;…[]…&gt;”, failure);
+</span></span><span class="line" line="71"><span>     }
+</span></span><span class="line" line="72"><span>     public void testComparisonErrorOverlapingMatches2Context() {
+</span></span><span class="line" line="73"><span>       String failure= 
+</span></span><span class="line" line="74"><span>      new ComparisonCompactor(2, “abcdde”, “abcde”).compact(null);
+</span></span><span class="line" line="75"><span>       assertEquals(“expected:&lt;…cd[d]e&gt; but was:&lt;…cd[]e&gt;”, failure);
+</span></span><span class="line" line="76"><span>     }
+</span></span><span class="line" line="77"><span> 
+</span></span><span class="line" line="78"><span>     public void testComparisonErrorWithActualNull() {
+</span></span><span class="line" line="79"><span>       String failure= new ComparisonCompactor(0, “a”, null).compact(null);
+</span></span><span class="line" line="80"><span>       assertEquals(“expected:&lt;a&gt; but was:&lt;null&gt;”, failure);
+</span></span><span class="line" line="81"><span>     }
+</span></span><span class="line" line="82"><span>  
+</span></span><span class="line" line="83"><span>     public void testComparisonErrorWithActualNullContext() {
+</span></span><span class="line" line="84"><span>       String failure= new ComparisonCompactor(2, “a”, null).compact(null);
+</span></span><span class="line" line="85"><span>       assertEquals(“expected:&lt;a&gt; but was:&lt;null&gt;”, failure);
+</span></span><span class="line" line="86"><span>    }
+</span></span><span class="line" line="87"><span> 
+</span></span><span class="line" line="88"><span>    public void testComparisonErrorWithExpectedNull() {
+</span></span><span class="line" line="89"><span>      String failure= new ComparisonCompactor(0, null, “a”).compact(null);
+</span></span><span class="line" line="90"><span>      assertEquals(“expected:&lt;null&gt; but was:&lt;a&gt;”, failure);
+</span></span><span class="line" line="91"><span>    }
+</span></span><span class="line" line="92"><span> 
+</span></span><span class="line" line="93"><span>    public void testComparisonErrorWithExpectedNullContext() {
+</span></span><span class="line" line="94"><span>      String failure= new ComparisonCompactor(2, null, “a”).compact(null);
+</span></span><span class="line" line="95"><span>      assertEquals(“expected:&lt;null&gt; but was:&lt;a&gt;”, failure);
+</span></span><span class="line" line="96"><span>    }
+</span></span><span class="line" line="97"><span>    public void testBug609972() {
+</span></span><span class="line" line="98"><span>      String failure= new ComparisonCompactor(10, “S&amp;P500”, “0”).compact(null);
+</span></span><span class="line" line="99"><span>      assertEquals(“expected:&lt;[S&amp;P50]0&gt; but was:&lt;[]0&gt;”, failure);
+</span></span><span class="line" line="100"><span>    }
+</span></span><span class="line" line="101"><span>   }
+</span></span></code><!--]--></pre><!--]--><p><!--[-->I ran a code coverage analysis on the ComparisonCompactor using these tests. The code is 100 percent covered. Every line of code, every if statement and for loop, is executed by the tests. This gives me a high degree of confidence that the code works and a high degree of respect for the craftsmanship of the authors.<!--]--></p><p><!--[-->The code for ComparisonCompactor is in Listing 15-2. Take a moment to look over this code. I think you’ll find it to be nicely partitioned, reasonably expressive, and simple in structure. Once you are done, then we’ll pick the nits together.<!--]--></p><p><!--[-->Listing 15-2 ComparisonCompactor.java (Original)<!--]--></p><!--[--><pre class="language-java shiki shiki-themes github-light github-dark" style=""><!--[--><code><span class="line" line="1"><span>   package junit.framework;
+</span></span><span class="line" line="2"><span> 
+</span></span><span class="line" line="3"><span>   public class ComparisonCompactor {
+</span></span><span class="line" line="4"><span> 
+</span></span><span class="line" line="5"><span>     private static final String ELLIPSIS = “…”;
+</span></span><span class="line" line="6"><span>     private static final String DELTA_END = “]”;
+</span></span><span class="line" line="7"><span>     private static final String DELTA_START = “[”;
+</span></span><span class="line" line="8"><span> 
+</span></span><span class="line" line="9"><span>     private int fContextLength;
+</span></span><span class="line" line="10"><span>     private String fExpected;
+</span></span><span class="line" line="11"><span>     private String fActual;
+</span></span><span class="line" line="12"><span>     private int fPrefix;
+</span></span><span class="line" line="13"><span>     private int fSuffix;
+</span></span><span class="line" line="14"><span> 
+</span></span><span class="line" line="15"><span>     public ComparisonCompactor(int contextLength,
+</span></span><span class="line" line="16"><span>                                String expected,
+</span></span><span class="line" line="17"><span>                                  String actual) {
+</span></span><span class="line" line="18"><span>       fContextLength = contextLength;
+</span></span><span class="line" line="19"><span>       fExpected = expected;
+</span></span><span class="line" line="20"><span>       fActual = actual;
+</span></span><span class="line" line="21"><span>     }
+</span></span><span class="line" line="22"><span> 
+</span></span><span class="line" line="23"><span>     public String compact(String message) {
+</span></span><span class="line" line="24"><span>       if (fExpected == null || fActual == null || areStringsEqual())
+</span></span><span class="line" line="25"><span>         return Assert.format(message, fExpected, fActual);
+</span></span><span class="line" line="26"><span emptylineplaceholder="true">
+</span></span><span class="line" line="27"><span>       findCommonPrefix();
+</span></span><span class="line" line="28"><span>       findCommonSuffix();
+</span></span><span class="line" line="29"><span>       String expected = compactString(fExpected);
+</span></span><span class="line" line="30"><span>       String actual = compactString(fActual);
+</span></span><span class="line" line="31"><span>       return Assert.format(message, expected, actual);
+</span></span><span class="line" line="32"><span>     }
+</span></span><span class="line" line="33"><span> 
+</span></span><span class="line" line="34"><span>     private String compactString(String source) {
+</span></span><span class="line" line="35"><span>       String result = DELTA_START + 
+</span></span><span class="line" line="36"><span>                         source.substring(fPrefix, source.length() - fSuffix + 1) + DELTA_END;
+</span></span><span class="line" line="37"><span>       if (fPrefix &gt; 0)
+</span></span><span class="line" line="38"><span>         result = computeCommonPrefix() + result;
+</span></span><span class="line" line="39"><span>       if (fSuffix &gt; 0)
+</span></span><span class="line" line="40"><span>         result = result + computeCommonSuffix();
+</span></span><span class="line" line="41"><span>       return result;
+</span></span><span class="line" line="42"><span>   }
+</span></span><span class="line" line="43"><span>   private void findCommonPrefix() {
+</span></span><span class="line" line="44"><span>     fPrefix = 0;
+</span></span><span class="line" line="45"><span>     int end = Math.min(fExpected.length(), fActual.length());
+</span></span><span class="line" line="46"><span>     for (; fPrefix &lt; end; fPrefix++) {
+</span></span><span class="line" line="47"><span>       if (fExpected.charAt(fPrefix) != fActual.charAt(fPrefix))
+</span></span><span class="line" line="48"><span>         break;
+</span></span><span class="line" line="49"><span>     }
+</span></span><span class="line" line="50"><span>   }
+</span></span><span class="line" line="51"><span> 
+</span></span><span class="line" line="52"><span>   private void findCommonSuffix() {
+</span></span><span class="line" line="53"><span>     int expectedSuffix = fExpected.length() - 1;
+</span></span><span class="line" line="54"><span>     int actualSuffix = fActual.length() - 1;
+</span></span><span class="line" line="55"><span>     for (;
+</span></span><span class="line" line="56"><span>          actualSuffix &gt;= fPrefix &amp;&amp; expectedSuffix &gt;= fPrefix;
+</span></span><span class="line" line="57"><span>           actualSuffix--, expectedSuffix--) {
+</span></span><span class="line" line="58"><span>       if (fExpected.charAt(expectedSuffix) != fActual.charAt(actualSuffix))
+</span></span><span class="line" line="59"><span>         break;
+</span></span><span class="line" line="60"><span>     }
+</span></span><span class="line" line="61"><span>     fSuffix = fExpected.length() - expectedSuffix;
+</span></span><span class="line" line="62"><span>   }
+</span></span><span class="line" line="63"><span> 
+</span></span><span class="line" line="64"><span>   private String computeCommonPrefix() {
+</span></span><span class="line" line="65"><span>     return (fPrefix &gt; fContextLength ? ELLIPSIS : “”) +
+</span></span><span class="line" line="66"><span>              fExpected.substring(Math.max(0, fPrefix - fContextLength),
+</span></span><span class="line" line="67"><span>                                     fPrefix);
+</span></span><span class="line" line="68"><span>   }
+</span></span><span class="line" line="69"><span>   private String computeCommonSuffix() {
+</span></span><span class="line" line="70"><span>     int end = Math.min(fExpected.length() - fSuffix + 1 + fContextLength,
+</span></span><span class="line" line="71"><span>                          fExpected.length());
+</span></span><span class="line" line="72"><span>     return fExpected.substring(fExpected.length() - fSuffix + 1, end) +
+</span></span><span class="line" line="73"><span>            (fExpected.length() - fSuffix + 1 &lt; fExpected.length() -  fContextLength ? ELLIPSIS : “”);
+</span></span><span class="line" line="74"><span> 
+</span></span><span class="line" line="75"><span>   }
+</span></span><span class="line" line="76"><span> 
+</span></span><span class="line" line="77"><span>   private boolean areStringsEqual() {
+</span></span><span class="line" line="78"><span>     return fExpected.equals(fActual);
+</span></span><span class="line" line="79"><span>   }
+</span></span><span class="line" line="80"><span>  }
+</span></span></code><!--]--></pre><!--]--><p><!--[-->You might have a few complaints about this module. There are some long expressions and some strange +1s and so forth. But overall this module is pretty good. After all, it might have looked like Listing 15-3.<!--]--></p><p><!--[-->Listing 15-3 ComparisonCompator.java (defactored)<!--]--></p><!--[--><pre class="language-java shiki shiki-themes github-light github-dark" style=""><!--[--><code><span class="line" line="1"><span>   package junit.framework;
+</span></span><span class="line" line="2"><span>   public class  ComparisonCompactor {
+</span></span><span class="line" line="3"><span>     private int ctxt;
+</span></span><span class="line" line="4"><span>     private String s1;
+</span></span><span class="line" line="5"><span>     private String s2;
+</span></span><span class="line" line="6"><span>     private int pfx;
+</span></span><span class="line" line="7"><span>     private int sfx;
+</span></span><span class="line" line="8"><span>     public ComparisonCompactor(int ctxt, String s1, String s2) {
+</span></span><span class="line" line="9"><span>       this.ctxt = ctxt;
+</span></span><span class="line" line="10"><span>       this.s1 = s1;
+</span></span><span class="line" line="11"><span>       this.s2 = s2;
+</span></span><span class="line" line="12"><span>     }
+</span></span><span class="line" line="13"><span> 
+</span></span><span class="line" line="14"><span>     public String compact(String msg) {
+</span></span><span class="line" line="15"><span>       if (s1 == null || s2 == null || s1.equals(s2))
+</span></span><span class="line" line="16"><span>         return Assert.format(msg, s1, s2);
+</span></span><span class="line" line="17"><span> 
+</span></span><span class="line" line="18"><span>       pfx = 0;
+</span></span><span class="line" line="19"><span>       for (; pfx &lt; Math.min(s1.length(), s2.length()); pfx++) {
+</span></span><span class="line" line="20"><span>         if (s1.charAt(pfx) != s2.charAt(pfx))
+</span></span><span class="line" line="21"><span>           break;
+</span></span><span class="line" line="22"><span>       }
+</span></span><span class="line" line="23"><span>       int sfx1 = s1.length() - 1;
+</span></span><span class="line" line="24"><span>       int sfx2 = s2.length() - 1;
+</span></span><span class="line" line="25"><span>       for (; sfx2 &gt;= pfx &amp;&amp; sfx1 &gt;= pfx; sfx2--, sfx1--) {
+</span></span><span class="line" line="26"><span>         if (s1.charAt(sfx1) != s2.charAt(sfx2))
+</span></span><span class="line" line="27"><span>         break;
+</span></span><span class="line" line="28"><span>     }
+</span></span><span class="line" line="29"><span>       sfx = s1.length() - sfx1;
+</span></span><span class="line" line="30"><span>       String cmp1 = compactString(s1);
+</span></span><span class="line" line="31"><span>       String cmp2 = compactString(s2);
+</span></span><span class="line" line="32"><span>       return Assert.format(msg, cmp1, cmp2);
+</span></span><span class="line" line="33"><span>   }
+</span></span><span class="line" line="34"><span>   private String compactString(String s) {
+</span></span><span class="line" line="35"><span>     String result =
+</span></span><span class="line" line="36"><span>      “[“ + s.substring(pfx, s.length() - sfx + 1) + “]”;
+</span></span><span class="line" line="37"><span>     if (pfx &gt; 0)
+</span></span><span class="line" line="38"><span>       result = (pfx &gt; ctxt ? “…” : “”) +
+</span></span><span class="line" line="39"><span>         s1.substring(Math.max(0, pfx - ctxt), pfx) + result;
+</span></span><span class="line" line="40"><span>     if (sfx &gt; 0) {
+</span></span><span class="line" line="41"><span>       int end = Math.min(s1.length() - sfx + 1 + ctxt, s1.length());
+</span></span><span class="line" line="42"><span>       result = result + (s1.substring(s1.length() - sfx + 1, end) +
+</span></span><span class="line" line="43"><span>         (s1.length() - sfx + 1 &lt; s1.length() - ctxt ? “…” : “”));
+</span></span><span class="line" line="44"><span>     }
+</span></span><span class="line" line="45"><span>     return result;
+</span></span><span class="line" line="46"><span>    }
+</span></span><span class="line" line="47"><span>  }
+</span></span></code><!--]--></pre><!--]--><p><!--[-->Even though the authors left this module in very good shape, the Boy Scout Rule2 tells us we should leave it cleaner than we found it. So, how can we improve on the original code in Listing 15-2?<!--]--></p><ol start="2"><!--[--><li><!--[-->See “The Boy Scout Rule” on page 14.<!--]--></li><!--]--></ol><p><!--[-->The first thing I don’t care for is the f prefix for the member variables <span>N6</span>. Today’s environments make this kind of scope encoding redundant. So let’s eliminate all the f’s.<!--]--></p><!--[--><pre class="language-java shiki shiki-themes github-light github-dark" style=""><!--[--><code><span class="line" line="1"><span>   private int contextLength;
+</span></span><span class="line" line="2"><span>   private String expected;
+</span></span><span class="line" line="3"><span>   private String actual;
+</span></span><span class="line" line="4"><span>   private int prefix;
+</span></span><span class="line" line="5"><span>   private int suffix;
+</span></span></code><!--]--></pre><!--]--><p><!--[-->Next, we have an unencapsulated conditional at the beginning of the compact function <span>G28</span>.<!--]--></p><!--[--><pre class="language-java shiki shiki-themes github-light github-dark" style=""><!--[--><code><span class="line" line="1"><span>   public String compact(String message) {
+</span></span><span class="line" line="2"><span>     if (expected == null || actual == null || areStringsEqual())
+</span></span><span class="line" line="3"><span>       return Assert.format(message, expected, actual);
+</span></span><span class="line" line="4"><span>     findCommonPrefix();
+</span></span><span class="line" line="5"><span>     findCommonSuffix();
+</span></span><span class="line" line="6"><span>     String expected = compactString(this.expected);
+</span></span><span class="line" line="7"><span>     String actual = compactString(this.actual);
+</span></span><span class="line" line="8"><span>     return Assert.format(message, expected, actual);
+</span></span><span class="line" line="9"><span>   }
+</span></span></code><!--]--></pre><!--]--><p><!--[-->This conditional should be encapsulated to make our intent clear. So let’s extract a method that explains it.<!--]--></p><!--[--><pre class="language-java shiki shiki-themes github-light github-dark" style=""><!--[--><code><span class="line" line="1"><span>     public String compact(String message) {
+</span></span><span class="line" line="2"><span>       if (shouldNotCompact())
+</span></span><span class="line" line="3"><span>         return Assert.format(message, expected, actual);
+</span></span><span class="line" line="4"><span>       findCommonPrefix();
+</span></span><span class="line" line="5"><span>       findCommonSuffix();
+</span></span><span class="line" line="6"><span>       String expected = compactString(this.expected);
+</span></span><span class="line" line="7"><span>       String actual = compactString(this.actual);
+</span></span><span class="line" line="8"><span>       return Assert.format(message, expected, actual);
+</span></span><span class="line" line="9"><span>     }
+</span></span><span class="line" line="10"><span>private boolean shouldNotCompact() {
+</span></span><span class="line" line="11"><span>       return expected == null || actual == null || areStringsEqual();
+</span></span><span class="line" line="12"><span>     }
+</span></span></code><!--]--></pre><!--]--><p><!--[-->I don’t much care for the this.expected and this.actual notation in the compact function. This happened when we changed the name of fExpected to expected. Why are there variables in this function that have the same names as the member variables? Don’t they represent something else <span>N4</span>? We should make the names unambiguous.<!--]--></p><p><!--[-->String compactExpected = compactString(expected);   String compactActual = compactString(actual);<!--]--></p><p><!--[-->Negatives are slightly harder to understand than positives <span>G29</span>. So let’s turn that if statement on its head and invert the sense of the conditional.<!--]--></p><!--[--><pre class="language-java shiki shiki-themes github-light github-dark" style=""><!--[--><code><span class="line" line="1"><span>   public String compact(String message) {
+</span></span><span class="line" line="2"><span>     if (canBeCompacted()) {
+</span></span><span class="line" line="3"><span>       findCommonPrefix();
+</span></span><span class="line" line="4"><span>       findCommonSuffix();
+</span></span><span class="line" line="5"><span>       String compactExpected = compactString(expected);
+</span></span><span class="line" line="6"><span>       String compactActual = compactString(actual);
+</span></span><span class="line" line="7"><span>       return Assert.format(message, compactExpected, compactActual);
+</span></span><span class="line" line="8"><span>     } else {
+</span></span><span class="line" line="9"><span>       return Assert.format(message, expected, actual);
+</span></span><span class="line" line="10"><span>     }
+</span></span><span class="line" line="11"><span>   }
+</span></span><span class="line" line="12"><span>   private boolean canBeCompacted() {
+</span></span><span class="line" line="13"><span>     return expected != null &amp;&amp; actual != null &amp;&amp; ! areStringsEqual();
+</span></span><span class="line" line="14"><span>   }
+</span></span></code><!--]--></pre><!--]--><p><!--[-->The name of the function is strange <span>N7</span>. Although it does compact the strings, it actually might not compact the strings if canBeCompacted returns false. So naming this function compact hides the side effect of the error check. Notice also that the function returns a formatted message, not just the compacted strings. So the name of the function should really be formatCompactedComparison. That makes it read a lot better when taken with the function argument:<!--]--></p><!--[--><pre class="language-java shiki shiki-themes github-light github-dark" style=""><!--[--><code><span class="line" line="1"><span>   public String formatCompactedComparison(String message) {
+</span></span><span class="line" line="2"><span emptylineplaceholder="true">
+</span></span><span class="line" line="3"><span>The body of the if statement is where the true compacting of the expected and actual strings is done. We should extract that as a method named compactExpectedAndActual. However, we want the formatCompactedComparison function to do all the formatting. The compact… function should do nothing but compacting [G30]. So let’s split it up as follows:
+</span></span><span class="line" line="4"><span>```java
+</span></span><span class="line" line="5"><span>  …
+</span></span><span class="line" line="6"><span>    private String compactExpected;
+</span></span><span class="line" line="7"><span>    private String compactActual; 
+</span></span><span class="line" line="8"><span>  …
+</span></span><span class="line" line="9"><span>    public String formatCompactedComparison(String message) {
+</span></span><span class="line" line="10"><span>      if (canBeCompacted()) {
+</span></span><span class="line" line="11"><span>        compactExpectedAndActual();
+</span></span><span class="line" line="12"><span>        return Assert.format(message, compactExpected, compactActual);
+</span></span><span class="line" line="13"><span>      } else { 
+</span></span><span class="line" line="14"><span emptylineplaceholder="true">
+</span></span><span class="line" line="15"><span>        return Assert.format(message, expected, actual);
+</span></span><span class="line" line="16"><span>      }
+</span></span><span class="line" line="17"><span>    }
+</span></span><span class="line" line="18"><span>    private void compactExpectedAndActual() {
+</span></span><span class="line" line="19"><span>      findCommonPrefix();
+</span></span><span class="line" line="20"><span>      findCommonSuffix();
+</span></span><span class="line" line="21"><span>      compactExpected = compactString(expected);
+</span></span><span class="line" line="22"><span>      compactActual = compactString(actual);
+</span></span><span class="line" line="23"><span>    }
+</span></span></code><!--]--></pre><!--]--><p><!--[-->Notice that this required us to promote compactExpected and compactActual to member variables. I don’t like the way that the last two lines of the new function return variables, but the first two don’t. They aren’t using consistent conventions <span>G11</span>. So we should change findCommonPrefix and findCommonSuffix to return the prefix and suffix values.<!--]--></p><!--[--><pre class="language-java shiki shiki-themes github-light github-dark" style=""><!--[--><code><span class="line" line="1"><span>  private void compactExpectedAndActual() {
+</span></span><span class="line" line="2"><span>    prefixIndex = findCommonPrefix();
+</span></span><span class="line" line="3"><span>    suffixIndex = findCommonSuffix();
+</span></span><span class="line" line="4"><span>    compactExpected = compactString(expected);
+</span></span><span class="line" line="5"><span>    compactActual = compactString(actual);
+</span></span><span class="line" line="6"><span>  }
+</span></span><span class="line" line="7"><span>  private int findCommonPrefix() {
+</span></span><span class="line" line="8"><span>    int prefixIndex = 0;
+</span></span><span class="line" line="9"><span>    int end = Math.min(expected.length(), actual.length());
+</span></span><span class="line" line="10"><span>    for (; prefixIndex &lt; end; prefixIndex++) {
+</span></span><span class="line" line="11"><span>      if (expected.charAt(prefixIndex) != actual.charAt(prefixIndex))
+</span></span><span class="line" line="12"><span>        break;
+</span></span><span class="line" line="13"><span>    }
+</span></span><span class="line" line="14"><span>    return prefixIndex;
+</span></span><span class="line" line="15"><span>  }
+</span></span><span class="line" line="16"><span>  private int findCommonSuffix() {  
+</span></span><span class="line" line="17"><span>    int expectedSuffix = expected.length() - 1;
+</span></span><span class="line" line="18"><span>    int actualSuffix = actual.length() - 1;
+</span></span><span class="line" line="19"><span>    for (; actualSuffix &gt;= prefixIndex &amp;&amp; expectedSuffix &gt;= prefixIndex;
+</span></span><span class="line" line="20"><span>         actualSuffix--, expectedSuffix--) {
+</span></span><span class="line" line="21"><span>      if (expected.charAt(expectedSuffix) != actual.charAt(actualSuffix))
+</span></span><span class="line" line="22"><span>        break;
+</span></span><span class="line" line="23"><span>    }
+</span></span><span class="line" line="24"><span>    return expected.length() - expectedSuffix;
+</span></span><span class="line" line="25"><span>  }
+</span></span></code><!--]--></pre><!--]--><p><!--[-->We should also change the names of the member variables to be a little more accurate <span>N1</span>; after all, they are both indices.<!--]--></p><p><!--[-->Careful inspection of findCommonSuffix exposes a hidden temporal coupling <span>G31</span>; it depends on the fact that prefixIndex is calculated by findCommonPrefix. If these two functions were called out of order, there would be a difficult debugging session ahead. So, to expose this temporal coupling, let’s have findCommonSuffix take the prefixIndex as an argument.<!--]--></p><!--[--><pre class="language-java shiki shiki-themes github-light github-dark" style=""><!--[--><code><span class="line" line="1"><span>   private void compactExpectedAndActual() {
+</span></span><span class="line" line="2"><span>     prefixIndex = findCommonPrefix();
+</span></span><span class="line" line="3"><span>     suffixIndex = findCommonSuffix(prefixIndex);
+</span></span><span class="line" line="4"><span>     compactExpected = compactString(expected);
+</span></span><span class="line" line="5"><span>     compactActual = compactString(actual);
+</span></span><span class="line" line="6"><span>   }
+</span></span><span class="line" line="7"><span>   private int findCommonSuffix(int prefixIndex) {
+</span></span><span class="line" line="8"><span>     int expectedSuffix = expected.length() - 1;
+</span></span><span class="line" line="9"><span>     int actualSuffix = actual.length() - 1;
+</span></span><span class="line" line="10"><span>     for (; actualSuffix &gt;= prefixIndex &amp;&amp; expectedSuffix &gt;= prefixIndex;
+</span></span><span class="line" line="11"><span>          actualSuffix--, expectedSuffix--) {
+</span></span><span class="line" line="12"><span>       if (expected.charAt(expectedSuffix) != actual.charAt(actualSuffix))
+</span></span><span class="line" line="13"><span>         break;
+</span></span><span class="line" line="14"><span>     }
+</span></span><span class="line" line="15"><span>     return expected.length() - expectedSuffix;
+</span></span><span class="line" line="16"><span>   }
+</span></span></code><!--]--></pre><!--]--><p><!--[-->I’m not really happy with this. The passing of the prefixIndex argument is a bit arbitrary <span>G32</span>. It works to establish the ordering but does nothing to explain the need for that ordering. Another programmer might undo what we have done because there’s no indication that the parameter is really needed. So let’s take a different tack.<!--]--></p><!--[--><pre class="language-java shiki shiki-themes github-light github-dark" style=""><!--[--><code><span class="line" line="1"><span>   private void compactExpectedAndActual() {
+</span></span><span class="line" line="2"><span>     findCommonPrefixAndSuffix();
+</span></span><span class="line" line="3"><span>     compactExpected = compactString(expected);
+</span></span><span class="line" line="4"><span>     compactActual = compactString(actual);
+</span></span><span class="line" line="5"><span>   }
+</span></span><span class="line" line="6"><span>   private void findCommonPrefixAndSuffix() {
+</span></span><span class="line" line="7"><span>     findCommonPrefix();
+</span></span><span class="line" line="8"><span>     int expectedSuffix = expected.length() - 1;
+</span></span><span class="line" line="9"><span>     int actualSuffix = actual.length() - 1;
+</span></span><span class="line" line="10"><span>     for (;
+</span></span><span class="line" line="11"><span>          actualSuffix &gt;= prefixIndex &amp;&amp; expectedSuffix &gt;= prefixIndex;
+</span></span><span class="line" line="12"><span>          actualSuffix--, expectedSuffix-- 
+</span></span><span class="line" line="13"><span>       )  {
+</span></span><span class="line" line="14"><span> 
+</span></span><span class="line" line="15"><span>       if (expected.charAt(expectedSuffix) != actual.charAt(actualSuffix))
+</span></span><span class="line" line="16"><span>         break;
+</span></span><span class="line" line="17"><span>     }
+</span></span><span class="line" line="18"><span>     suffixIndex = expected.length() - expectedSuffix;
+</span></span><span class="line" line="19"><span>   }
+</span></span><span class="line" line="20"><span>   private void findCommonPrefix() {
+</span></span><span class="line" line="21"><span>     prefixIndex = 0;
+</span></span><span class="line" line="22"><span>     int end = Math.min(expected.length(), actual.length());
+</span></span><span class="line" line="23"><span>     for (;   prefixIndex &lt; end; prefixIndex++)
+</span></span><span class="line" line="24"><span>       if (expected.charAt(prefixIndex) != actual.charAt(prefixIndex))
+</span></span><span class="line" line="25"><span>         break;
+</span></span><span class="line" line="26"><span>   }
+</span></span></code><!--]--></pre><!--]--><p><!--[-->We put findCommonPrefix and findCommonSuffix back the way they were, changing the name of findCommonSuffix to findCommonPrefixAnd Suffix and having it call findCommon-Prefix before doing anything else. That establishes the temporal nature of the two functions in a much more dramatic way than the previous solution. It also points out how ugly findCommonPrefixAndSuffix is. Let’s clean it up now.<!--]--></p><!--[--><pre class="language-java shiki shiki-themes github-light github-dark" style=""><!--[--><code><span class="line" line="1"><span>   private void findCommonPrefixAndSuffix() {
+</span></span><span class="line" line="2"><span>     findCommonPrefix();
+</span></span><span class="line" line="3"><span>     int suffixLength = 1; 
+</span></span><span class="line" line="4"><span>     for (; !suffixOverlapsPrefix(suffixLength); suffixLength++) {
+</span></span><span class="line" line="5"><span>       if (charFromEnd(expected, suffixLength) !=
+</span></span><span class="line" line="6"><span>            charFromEnd(actual, suffixLength))
+</span></span><span class="line" line="7"><span>         break;
+</span></span><span class="line" line="8"><span>     }
+</span></span><span class="line" line="9"><span>     suffixIndex = suffixLength;
+</span></span><span class="line" line="10"><span>   }
+</span></span><span class="line" line="11"><span>   private char charFromEnd(String s, int i) {
+</span></span><span class="line" line="12"><span>     return s.charAt(s.length()-i);}
+</span></span><span class="line" line="13"><span>   private boolean suffixOverlapsPrefix(int suffixLength) {
+</span></span><span class="line" line="14"><span>     return actual.length() - suffixLength &lt; prefixLength ||
+</span></span><span class="line" line="15"><span>       expected.length() - suffixLength &lt; prefixLength;
+</span></span><span class="line" line="16"><span>   }
+</span></span></code><!--]--></pre><!--]--><p><!--[-->This is much better. It exposes that the suffixIndex is really the length of the suffix and is not well named. The same is true of the prefixIndex, though in that case “index” and “length” are synonymous. Even so, it is more consistent to use “length.” The problem is that the suffixIndex variable is not zero based; it is 1 based and so is not a true length. This is also the reason that there are all those +1s in computeCommonSuffix <span>G33</span>. So let’s fix that. The result is in Listing 15-4.<!--]--></p><p><!--[-->Listing 15-4 ComparisonCompactor.java (interim)<!--]--></p><!--[--><pre class="language-java shiki shiki-themes github-light github-dark" style=""><!--[--><code><span class="line" line="1"><span>   public class ComparisonCompactor {
+</span></span><span class="line" line="2"><span>   …
+</span></span><span class="line" line="3"><span>     private int suffixLength;
+</span></span><span class="line" line="4"><span>   …
+</span></span><span class="line" line="5"><span>     private void findCommonPrefixAndSuffix() {
+</span></span><span class="line" line="6"><span>       findCommonPrefix();
+</span></span><span class="line" line="7"><span>       suffixLength = 0;
+</span></span><span class="line" line="8"><span>       for (; !suffixOverlapsPrefix(suffixLength); suffixLength++) {
+</span></span><span class="line" line="9"><span>         if (charFromEnd(expected, suffixLength) !=
+</span></span><span class="line" line="10"><span>             charFromEnd(actual, suffixLength))
+</span></span><span class="line" line="11"><span>           break;
+</span></span><span class="line" line="12"><span>       }
+</span></span><span class="line" line="13"><span>    }
+</span></span><span class="line" line="14"><span>    private char charFromEnd(String s, int i) {
+</span></span><span class="line" line="15"><span>      return s.charAt(s.length() - i - 1);
+</span></span><span class="line" line="16"><span>    }
+</span></span><span class="line" line="17"><span>    private boolean suffixOverlapsPrefix(int suffixLength) {
+</span></span><span class="line" line="18"><span>      return actual.length() - suffixLength &lt;= prefixLength ||
+</span></span><span class="line" line="19"><span>        expected.length() - suffixLength &lt;= prefixLength;
+</span></span><span class="line" line="20"><span>    }
+</span></span><span class="line" line="21"><span> …
+</span></span><span class="line" line="22"><span>    private String compactString(String source) {
+</span></span><span class="line" line="23"><span>      String result =
+</span></span><span class="line" line="24"><span>        DELTA_START +
+</span></span><span class="line" line="25"><span>        source.substring(prefixLength, source.length() - suffixLength) +
+</span></span><span class="line" line="26"><span>        DELTA_END;
+</span></span><span class="line" line="27"><span>      if (prefixLength &gt; 0)
+</span></span><span class="line" line="28"><span>        result = computeCommonPrefix() + result; 
+</span></span><span class="line" line="29"><span>      if (suffixLength &gt; 0)
+</span></span><span class="line" line="30"><span>        result = result + computeCommonSuffix();
+</span></span><span class="line" line="31"><span>      return result;
+</span></span><span class="line" line="32"><span>    }
+</span></span><span class="line" line="33"><span>  …
+</span></span><span class="line" line="34"><span>    private String computeCommonSuffix() {
+</span></span><span class="line" line="35"><span>      int end = Math.min(expected.length() - suffixLength +
+</span></span><span class="line" line="36"><span>        contextLength, expected.length()
+</span></span><span class="line" line="37"><span>      );
+</span></span><span class="line" line="38"><span>      return
+</span></span><span class="line" line="39"><span>        expected.substring(expected.length() - suffixLength, end) +
+</span></span><span class="line" line="40"><span>        (expected.length() - suffixLength &lt;
+</span></span><span class="line" line="41"><span>          expected.length() - contextLength ?
+</span></span><span class="line" line="42"><span>          ELLIPSIS : “”);
+</span></span><span class="line" line="43"><span>    }
+</span></span></code><!--]--></pre><!--]--><p><!--[-->We replaced the +1s in computeCommonSuffix with a -1 in charFromEnd, where it makes perfect sense, and two &lt;= operators in suffixOverlapsPrefix, where they also make perfect sense. This allowed us to change the name of suffixIndex to suffixLength, greatly enhancing the readability of the code.<!--]--></p><p><!--[-->There is a problem however. As I was eliminating the +1s, I noticed the following line in compactString:<!--]--></p><p><!--[-->if (suffixLength &gt; 0)<!--]--></p><p><!--[-->Take a look at it in Listing 15-4. By rights, because suffixLength is now one less than it used to be, I should change the &gt; operator to a &gt;= operator. But that makes no sense. It makes sense now! This means that it didn’t use to make sense and was probably a bug. Well, not quite a bug. Upon further analysis we see that the if statement now prevents a zero length suffix from being appended. Before we made the change, the if statement was nonfunctional because suffixIndex could never be less than one!<!--]--></p><p><!--[-->This calls into question both if statements in compactString! It looks as though they could both be eliminated. So let’s comment them out and run the tests. They passed! So let’s restructure compactString to eliminate the extraneous if statements and make the function much simpler <span>G9</span>.<!--]--></p><!--[--><pre class="language-java shiki shiki-themes github-light github-dark" style=""><!--[--><code><span class="line" line="1"><span>   private String compactString(String source) {
+</span></span><span class="line" line="2"><span>       return
+</span></span><span class="line" line="3"><span>         computeCommonPrefix() +
+</span></span><span class="line" line="4"><span>         DELTA_START +
+</span></span><span class="line" line="5"><span>         source.substring(prefixLength, source.length() - suffixLength) +
+</span></span><span class="line" line="6"><span>         DELTA_END +
+</span></span><span class="line" line="7"><span>         computeCommonSuffix();
+</span></span><span class="line" line="8"><span>   }
+</span></span></code><!--]--></pre><!--]--><p><!--[-->This is much better! Now we see that the compactString function is simply composing the fragments together. We can probably make this even clearer. Indeed, there are lots of little cleanups we could do. But rather than drag you through the rest of the changes, I’ll just show you the result in Listing 15-5.<!--]--></p><p><!--[-->Listing 15-5 ComparisonCompactor.java (final)<!--]--></p><!--[--><pre class="language-java shiki shiki-themes github-light github-dark" style=""><!--[--><code><span class="line" line="1"><span>   package junit.framework;
+</span></span><span class="line" line="2"><span>   public class ComparisonCompactor {
+</span></span><span class="line" line="3"><span> 
+</span></span><span class="line" line="4"><span>     private static final String ELLIPSIS = “…”;
+</span></span><span class="line" line="5"><span>     private static final String DELTA_END = “]”;
+</span></span><span class="line" line="6"><span>     private static final String DELTA_START = “[”;
+</span></span><span class="line" line="7"><span>     private int contextLength;
+</span></span><span class="line" line="8"><span>     private String expected;
+</span></span><span class="line" line="9"><span>     private String actual;
+</span></span><span class="line" line="10"><span>     private int prefixLength;
+</span></span><span class="line" line="11"><span>     private int suffixLength;
+</span></span><span class="line" line="12"><span> 
+</span></span><span class="line" line="13"><span>     public ComparisonCompactor(
+</span></span><span class="line" line="14"><span>       int contextLength, String expected, String actual
+</span></span><span class="line" line="15"><span>     ) {
+</span></span><span class="line" line="16"><span>       this.contextLength = contextLength;
+</span></span><span class="line" line="17"><span>       this.expected = expected;
+</span></span><span class="line" line="18"><span>       this.actual = actual;
+</span></span><span class="line" line="19"><span>     }
+</span></span><span class="line" line="20"><span> 
+</span></span><span class="line" line="21"><span>     public String formatCompactedComparison(String message) {
+</span></span><span class="line" line="22"><span>       String compactExpected = expected;
+</span></span><span class="line" line="23"><span>       String compactActual = actual;
+</span></span><span class="line" line="24"><span>       if (shouldBeCompacted()) {
+</span></span><span class="line" line="25"><span>         findCommonPrefixAndSuffix();
+</span></span><span class="line" line="26"><span>         compactExpected = compact(expected);
+</span></span><span class="line" line="27"><span>         compactActual = compact(actual);
+</span></span><span class="line" line="28"><span>      } 
+</span></span><span class="line" line="29"><span>      return Assert.format(message, compactExpected, compactActual);
+</span></span><span class="line" line="30"><span>    }
+</span></span><span class="line" line="31"><span> 
+</span></span><span class="line" line="32"><span>    private boolean shouldBeCompacted() {
+</span></span><span class="line" line="33"><span>      return !shouldNotBeCompacted();
+</span></span><span class="line" line="34"><span>    }
+</span></span><span class="line" line="35"><span> 
+</span></span><span class="line" line="36"><span>   private boolean shouldNotBeCompacted() {
+</span></span><span class="line" line="37"><span>     return expected == null ||
+</span></span><span class="line" line="38"><span>            actual == null ||
+</span></span><span class="line" line="39"><span>            expected.equals(actual);
+</span></span><span class="line" line="40"><span>   }
+</span></span><span class="line" line="41"><span> 
+</span></span><span class="line" line="42"><span>   private void findCommonPrefixAndSuffix() {
+</span></span><span class="line" line="43"><span>     findCommonPrefix();
+</span></span><span class="line" line="44"><span>     suffixLength = 0;
+</span></span><span class="line" line="45"><span>     for (; !suffixOverlapsPrefix(); suffixLength++) {
+</span></span><span class="line" line="46"><span>       if (charFromEnd(expected, suffixLength) !=
+</span></span><span class="line" line="47"><span>           charFromEnd(actual, suffixLength)
+</span></span><span class="line" line="48"><span>       )
+</span></span><span class="line" line="49"><span> 
+</span></span><span class="line" line="50"><span>         break;
+</span></span><span class="line" line="51"><span>      }
+</span></span><span class="line" line="52"><span>   }
+</span></span><span class="line" line="53"><span>   private char charFromEnd(String s, int i) {
+</span></span><span class="line" line="54"><span>     return s.charAt(s.length() - i - 1);
+</span></span><span class="line" line="55"><span>   }
+</span></span><span class="line" line="56"><span>   private boolean suffixOverlapsPrefix() {
+</span></span><span class="line" line="57"><span>     return actual.length() - suffixLength &lt;= prefixLength ||
+</span></span><span class="line" line="58"><span>       expected.length() - suffixLength &lt;= prefixLength;
+</span></span><span class="line" line="59"><span>   }
+</span></span><span class="line" line="60"><span> 
+</span></span><span class="line" line="61"><span>   private void findCommonPrefix() {
+</span></span><span class="line" line="62"><span>     prefixLength = 0;
+</span></span><span class="line" line="63"><span>     int end = Math.min(expected.length(), actual.length());
+</span></span><span class="line" line="64"><span>     for (; prefixLength &lt; end; prefixLength++)
+</span></span><span class="line" line="65"><span>       if (expected.charAt(prefixLength) != actual.charAt(prefixLength))
+</span></span><span class="line" line="66"><span>         break;
+</span></span><span class="line" line="67"><span>   }
+</span></span><span class="line" line="68"><span> 
+</span></span><span class="line" line="69"><span>   private String compact(String s) {
+</span></span><span class="line" line="70"><span>     return new StringBuilder()
+</span></span><span class="line" line="71"><span>       .append(startingEllipsis())
+</span></span><span class="line" line="72"><span>       .append(startingContext())
+</span></span><span class="line" line="73"><span>       .append(DELTA_START)
+</span></span><span class="line" line="74"><span>       .append(delta(s))
+</span></span><span class="line" line="75"><span>       .append(DELTA_END)
+</span></span><span class="line" line="76"><span>       .append(endingContext())
+</span></span><span class="line" line="77"><span>       .append(endingEllipsis())
+</span></span><span class="line" line="78"><span>       .toString();
+</span></span><span class="line" line="79"><span>   }
+</span></span><span class="line" line="80"><span>   private String startingEllipsis() {
+</span></span><span class="line" line="81"><span>     return prefixLength &gt; contextLength ? ELLIPSIS : “”;
+</span></span><span class="line" line="82"><span>   }
+</span></span><span class="line" line="83"><span>   private String startingContext() {
+</span></span><span class="line" line="84"><span>     int contextStart = Math.max(0, prefixLength - contextLength);
+</span></span><span class="line" line="85"><span>     int contextEnd = prefixLength;
+</span></span><span class="line" line="86"><span>     return expected.substring(contextStart, contextEnd);
+</span></span><span class="line" line="87"><span>   }
+</span></span><span class="line" line="88"><span>   private String delta(String s) {
+</span></span><span class="line" line="89"><span>     int deltaStart = prefixLength;
+</span></span><span class="line" line="90"><span>     int deltaEnd = s.length() - suffixLength;
+</span></span><span class="line" line="91"><span>     return s.substring(deltaStart, deltaEnd);
+</span></span><span class="line" line="92"><span>   }
+</span></span><span class="line" line="93"><span>   private String endingContext() {
+</span></span><span class="line" line="94"><span>     int contextStart = expected.length() - suffixLength;
+</span></span><span class="line" line="95"><span>     int contextEnd =
+</span></span><span class="line" line="96"><span>       Math.min(contextStart + contextLength, expected.length());
+</span></span><span class="line" line="97"><span>     return expected.substring(contextStart, contextEnd);
+</span></span><span class="line" line="98"><span>   }
+</span></span><span class="line" line="99"><span>   private String endingEllipsis() {
+</span></span><span class="line" line="100"><span>     return (suffixLength &gt; contextLength ? ELLIPSIS : “”);
+</span></span><span class="line" line="101"><span>   }
+</span></span><span class="line" line="102"><span>  }
+</span></span></code><!--]--></pre><!--]--><p><!--[-->This is actually quite pretty. The module is separated into a group of analysis functions and another group of synthesis functions. They are topologically sorted so that the definition of each function appears just after it is used. All the analysis functions appear first, and all the synthesis functions appear last.<!--]--></p><p><!--[-->If you look carefully, you will notice that I reversed several of the decisions I made earlier in this chapter. For example, I inlined some extracted methods back into formatCompactedComparison, and I changed the sense of the shouldNotBeCompacted expression. This is typical. Often one refactoring leads to another that leads to the undoing of the first. Refactoring is an iterative process full of trial and error, inevitably converging on something that we feel is worthy of a professional.<!--]--></p><p><!--[-->CONCLUSION
+And so we have satisfied the Boy Scout Rule. We have left this module a bit cleaner than we found it. Not that it wasn’t clean already. The authors had done an excellent job with it. But no module is immune from improvement, and each of us has the responsibility to leave the code a little better than we found it.<!--]--></p><style>html .default .shiki span {color: var(--shiki-default);background: var(--shiki-default-bg);font-style: var(--shiki-default-font-style);font-weight: var(--shiki-default-font-weight);text-decoration: var(--shiki-default-text-decoration);}html .shiki span {color: var(--shiki-default);background: var(--shiki-default-bg);font-style: var(--shiki-default-font-style);font-weight: var(--shiki-default-font-weight);text-decoration: var(--shiki-default-text-decoration);}html .dark .shiki span {color: var(--shiki-dark);background: var(--shiki-dark-bg);font-style: var(--shiki-dark-font-style);font-weight: var(--shiki-dark-font-weight);text-decoration: var(--shiki-dark-text-decoration);}html.dark .shiki span {color: var(--shiki-dark);background: var(--shiki-dark-bg);font-style: var(--shiki-dark-font-style);font-weight: var(--shiki-dark-font-weight);text-decoration: var(--shiki-dark-text-decoration);}</style></div></div><div class="docs-nav" data-v-dc5d594b><a href="/clean-code/ch14" class="nav-item prev" data-v-dc5d594b><span class="nav-label" data-v-dc5d594b>← 上一篇</span><span class="nav-title" data-v-dc5d594b>第 14 章 Successive Refinement</span></a><a href="/clean-code/ch16" class="nav-item next" data-v-dc5d594b><span class="nav-label" data-v-dc5d594b>下一篇 →</span><span class="nav-title" data-v-dc5d594b>第 16 章 Refactoring SerialDate</span></a></div><div class="floating-controls" data-v-dc5d594b data-v-438335de><!----><button class="control-btn" title="回到顶部" data-v-438335de><span class="icon" data-v-438335de>↑</span></button><!----><!----></div></article><!----></div></main><!--]--><footer class="app-footer" data-v-942c3d7f><div class="footer-divider" data-v-942c3d7f></div><p data-v-942c3d7f>Designed &amp; Built with Nuxt 3</p><p class="copyright" data-v-942c3d7f>© 2026 My Documentation Site</p></footer></main></div></div></div><div id="teleports"></div><script>window.__NUXT__={};window.__NUXT__.config={public:{mdc:{components:{prose:true,map:{p:"prose-p",a:"prose-a",blockquote:"prose-blockquote","code-inline":"prose-code-inline",code:"ProseCodeInline",em:"prose-em",h1:"prose-h1",h2:"prose-h2",h3:"prose-h3",h4:"prose-h4",h5:"prose-h5",h6:"prose-h6",hr:"prose-hr",img:"prose-img",ul:"prose-ul",ol:"prose-ol",li:"prose-li",strong:"prose-strong",table:"prose-table",thead:"prose-thead",tbody:"prose-tbody",td:"prose-td",th:"prose-th",tr:"prose-tr"}},headings:{anchorLinks:{h1:false,h2:true,h3:true,h4:true,h5:false,h6:false}}},content:{locales:[],defaultLocale:"",integrity:1769919889485,experimental:{stripQueryParameters:false,advanceQuery:false,clientDB:false},respectPathCase:false,api:{baseURL:"/api/_content"},navigation:{fields:[]},tags:{p:"prose-p",a:"prose-a",blockquote:"prose-blockquote","code-inline":"prose-code-inline",code:"ProseCodeInline",em:"prose-em",h1:"prose-h1",h2:"prose-h2",h3:"prose-h3",h4:"prose-h4",h5:"prose-h5",h6:"prose-h6",hr:"prose-hr",img:"prose-img",ul:"prose-ul",ol:"prose-ol",li:"prose-li",strong:"prose-strong",table:"prose-table",thead:"prose-thead",tbody:"prose-tbody",td:"prose-td",th:"prose-th",tr:"prose-tr"},highlight:{theme:{default:"github-light",dark:"github-dark"},preload:["javascript","typescript","vue","bash","json","yaml","markdown","html","css"],highlighter:"shiki",shikiEngine:"oniguruma",langs:["js","jsx","json","ts","tsx","vue","css","html","bash","md","mdc","yaml","javascript","typescript","vue","bash","json","yaml","markdown","html","css"]},wsUrl:"",documentDriven:false,host:"",trailingSlash:false,search:"",contentHead:true,anchorLinks:{depth:4,exclude:[1]}}},app:{baseURL:"/",buildId:"1beb83b2-3ae5-416a-8afb-811ac845e287",buildAssetsDir:"/_nuxt/",cdnURL:""}}</script>
+<script type="application/json" data-nuxt-data="nuxt-app" data-ssr="true" id="__NUXT_DATA__" data-src="/clean-code/ch15/_payload.json?1beb83b2-3ae5-416a-8afb-811ac845e287">[{"state":1,"once":3,"_errors":4,"serverRendered":7,"path":8,"prerenderedAt":9},["Reactive",2],{},["Set"],["ShallowReactive",5],{"navigation":6,"content-/clean-code/ch15":6,"surround-/clean-code/ch15":6},null,true,"/clean-code/ch15",1769919900940]</script></body></html>
