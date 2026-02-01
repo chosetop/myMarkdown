@@ -26,9 +26,9 @@ date: '2025-4-17'
    **!important最高**
    
 评分机制
-![pic1](/myBlog/firstBlog/pic1.png)
+![pic1](/myblog/firstblog/pic1.png)
 
-![pic2](/myBlog/firstBlog/pic2.png)
+![pic2](/myblog/firstblog/pic2.png)
 ## 四、怎么优化css（外观和性能）？
 外观：
 1. 统一视觉规范
@@ -164,7 +164,7 @@ outer: for (let i = 0; i < 5; i++)
 ## 九、如何上传，读文件？
 
 - FileReader对象 只能访问用户明确选择的文件内容，它不能用于从用户的文件系统中按路径名读取文件。[FileReader文档](https://developer.mozilla.org/zh-CN/docs/Web/API/FileReader)
-![pic4](/myBlog/firstBlog/pic4.png)
+![pic4](/myblog/firstblog/pic4.png) 
 ```vue
 <input type="file" id="fileInput" />
 <script>
@@ -309,7 +309,7 @@ terserOptions: {
 条件频繁切换，例如切换 tab 页、展开/收起菜单
 
 ## 十四、vuex和pinia的区别
-![pic5](/myBlog/firstBlog/pic5.png)
+![pic5](/myblog/firstblog/pic5.png)
 - vuex
 ```js
 // store.js

@@ -622,7 +622,7 @@ function _expandFromEnv(value) {
 const _inlineRuntimeConfig = {
   "app": {
     "baseURL": "/",
-    "buildId": "f20288a4-4c10-4500-bd95-7360fa9bf569",
+    "buildId": "214241dd-13cd-4992-b2d2-d8bb79eecbef",
     "buildAssetsDir": "/_nuxt/",
     "cdnURL": ""
   },
@@ -694,7 +694,7 @@ const _inlineRuntimeConfig = {
     "content": {
       "locales": [],
       "defaultLocale": "",
-      "integrity": 1769935281982,
+      "integrity": 1769936041645,
       "experimental": {
         "stripQueryParameters": false,
         "advanceQuery": false,
@@ -2210,7 +2210,7 @@ const handlers = [
   { route: '/api/_content/query/:qid/**:params', handler: _cwvH0S, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/query/:qid', handler: _cwvH0S, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/query', handler: _cwvH0S, lazy: false, middleware: false, method: "get" },
-  { route: '/api/_content/cache.1769935281982.json', handler: _gYHDQI, lazy: false, middleware: false, method: "get" },
+  { route: '/api/_content/cache.1769936041645.json', handler: _gYHDQI, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/navigation/:qid/**:params', handler: _cj9bCT, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/navigation/:qid', handler: _cj9bCT, lazy: false, middleware: false, method: "get" },
   { route: '/api/_content/navigation', handler: _cj9bCT, lazy: false, middleware: false, method: "get" },
